@@ -1,0 +1,114 @@
+"""Publish a verified Git snapshot into a separate COSBrowser sync folder."""
+
+import argparse
+import hashlib
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+from zipfile import ZIP_STORED, ZipFile, ZipInfo
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+# Review each new executable or config before including it in a release.
+RELEASE_FILES = (
+    "pyproject.toml",
+    "scripts/check_env.py",
+    "scripts/generate_data_overview.py",
+    "scripts/inspect_omnieeg.py",
+    "src/omnieeg/__init__.py",
+)
+
+
+def git(*args):
+    return subprocess.check_output(("git", "-C", str(ROOT), *args))
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def build_zip(commit, destination):
+    tree = {}
+    for entry in git("ls-tree", "-z", commit, "--", *RELEASE_FILES).split(b"\0"):
+        if entry:
+            header, name = entry.split(b"\t", 1)
+            mode, kind, object_id = header.decode("ascii").split()
+            tree[name.decode("utf-8")] = (mode, kind, object_id)
+
+    with ZipFile(destination, "w", compression=ZIP_STORED) as archive:
+        for name in RELEASE_FILES:
+            mode, kind, object_id = tree.get(name, ("", "", ""))
+            if kind != "blob" or mode not in {"100644", "100755"}:
+                raise ValueError(f"{commit}: missing or non-regular release file: {name}")
+            payload = git("cat-file", "blob", object_id)
+            if not payload.strip():
+                raise ValueError(f"{commit}: empty release file: {name}")
+            if name.endswith(".py"):
+                compile(payload, name, "exec")
+            member = ZipInfo(name)
+            member.create_system = 3
+            member.external_attr = int(mode, 8) << 16
+            archive.writestr(member, payload)
+
+    with ZipFile(destination) as archive:
+        if tuple(archive.namelist()) != RELEASE_FILES or archive.testzip() is not None:
+            raise ValueError("Release ZIP failed the member or CRC check")
+
+
+def publish(commit, deploy_dir):
+    deploy_dir = deploy_dir.resolve()
+    if deploy_dir.is_relative_to(ROOT) or ROOT.is_relative_to(deploy_dir):
+        raise ValueError("Choose a deployment directory separate from the Git worktree")
+    deploy_dir.mkdir(parents=True, exist_ok=True)
+    name = f"source_{commit}.zip"
+    target = deploy_dir / name
+
+    # A sibling directory keeps staging outside sync and on the same filesystem.
+    with tempfile.TemporaryDirectory(prefix=".omnieeg-stage-", dir=deploy_dir.parent) as staging:
+        source = Path(staging) / name
+        build_zip(commit, source)
+        digest = sha256(source)
+        size = source.stat().st_size
+        try:
+            # Atomic creation without replacing an archive published by another process.
+            os.link(source, target)
+        except FileExistsError:
+            if target.is_symlink() or not target.is_file() or sha256(target) != digest:
+                raise ValueError(f"Refusing to overwrite a different file: {target}") from None
+    return target, digest, size
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--commit", default="HEAD", help="Git commit or ref (default: HEAD)")
+    parser.add_argument("--deploy-dir", type=Path, required=True)
+    parser.add_argument("--allow-dirty", action="store_true", help="Still package only the named commit")
+    args = parser.parse_args()
+    try:
+        if not args.allow_dirty and git("status", "--porcelain=v1", "--untracked-files=all"):
+            raise ValueError("Commit or set aside worktree changes before publishing")
+        commit = git("rev-parse", "--verify", "--end-of-options", f"{args.commit}^{{commit}}")
+        commit = commit.decode("ascii").strip()
+        target, digest, size = publish(commit, args.deploy_dir)
+    except (OSError, ValueError, SyntaxError, subprocess.CalledProcessError) as exc:
+        parser.exit(1, f"Deployment failed: {exc}\n")
+
+    print(f"version={commit}\nfile={target}\nbytes={size}\nsha256={digest}")
+    print("TI-ONE (Phase 0 environment check):")
+    print(f"""set -eu
+archive=/opt/ml/code/{target.name}
+printf '%s  %s\\n' {digest} "$archive" | sha256sum -c -
+workdir=$(mktemp -d)
+python -m zipfile -e "$archive" "$workdir"
+cd "$workdir"
+python scripts/check_env.py --tione""")
+
+
+if __name__ == "__main__":
+    main()
