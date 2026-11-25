@@ -8,21 +8,21 @@
 
 ![各任务标签比例](figures/signal_analysis/02_label_distributions.png)
 
-![有效通道和存储窗口时长](figures/signal_analysis/07_shape_overview.png)
+![存储通道数和窗口时长](figures/signal_analysis/07_shape_overview.png)
 
 ## 信号抽检
 
-2026 年 11 月 25 日，每个任务按窗口随机抽取 1,024 个样本，种子为 42。全量 Metadata 用于窗口数、被试数、标签频数和存储形状统计。抽样身份对账覆盖每个任务的 1,024 个窗口。
+2026 年 11 月 25 日，每个任务按窗口随机抽取 1,024 个样本，种子为 42。14 个任务共 14,336 个窗口均产出了 Welch 功率谱和振幅统计。抽检范围内 NaN/Inf 点数与恒定通道数均为 0。
 
-- `reliability_02` 的 1,024 个抽样窗口全部获得 0–500 Hz Welch PSD，保留 1,000 Hz 采样率。50 Hz 附近有明显凹陷，RMS 中位数为 72.34，绝对振幅 P99 的中位数为 178.01，均以存储数值计。
-- 12 个任务的抽样窗口未通过分析脚本的 `valid_length` 检查，`stimulus_02` 的抽样窗口因通道掩码缺失或无效被跳过。这 13 个任务的频谱和振幅结果均为空。
-- `stimulus_02` 的 74,714 个 Metadata 窗口均记录为 `128 × 400`，涉及 3 位被试。图中该任务的有效通道数留空。具体滤波参数、处理历史和信号物理单位仍待确认。
+- 统计使用完整存储窗口的全部通道和时间点，包含其中可能存在的非 EEG 通道。`valid_length` 和 `channel_mask` 单独汇总。
+- 抽样窗口的 `valid_length` 均等于 `C × T`。其中 `reliability_02` 为单通道，`C × T` 同时等于 `T`。`stimulus_02` 的 1,024 个抽样窗口均缺少通道掩码，有效通道数仍待确认。
+- 跨任务归一化频谱统一展示 0–100 Hz。`reliability_02` 按 1,000 Hz 原采样率分析，完整频谱保留至 500 Hz。信号物理单位和具体预处理历史仍待确认。
 
-![reliability_02 归一化功率谱，0–100 Hz](figures/signal_analysis/04_normalized_psd.png)
+![14 个任务的归一化功率谱，0–100 Hz](figures/signal_analysis/04_normalized_psd.png)
 
-- [完整频谱与各任务覆盖情况](figures/signal_analysis/03_psd_by_task.png)
-- [相对频带功率](figures/signal_analysis/05_bandpower.png)
-- [RMS 与绝对振幅分布](figures/signal_analysis/06_amplitude.png)
+- [各任务完整频谱](figures/signal_analysis/03_psd_by_task.png)
+- [相对频带功率](figures/signal_analysis/05_bandpower.png) · [RMS 与绝对振幅](figures/signal_analysis/06_amplitude.png)
+- [按类别的归一化功率谱](figures/signal_analysis/08_class_psd.png) · [按类别的相对频带功率](figures/signal_analysis/09_class_bandpower.png)
 - [任务汇总 CSV](figures/signal_analysis/summary.csv) · [频谱、标签计数及质控 JSON](figures/signal_analysis/report.json)
 
 ## 数据规格
