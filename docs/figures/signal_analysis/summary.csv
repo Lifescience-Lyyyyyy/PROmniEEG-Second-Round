@@ -1,0 +1,15 @@
+﻿dataset,status,windows,subjects,sampling_rate_hz,signal_unit,classes_observed,shards,sampled_windows,psd_windows,median_rms,median_abs_p99,nonfinite_fraction_valid_points,constant_fraction_finite_channels
+disease_01,ok,7560,109,200.0,unknown,2,1,1024,0,,,,
+disease_02,ok,5660,56,200.0,,2,1,1024,0,,,,
+emotion_01,ok,9324,111,200.0,,9,1,1024,0,,,,
+emotion_02,ok,12909,13,200.0,,3,1,1024,0,,,,
+motor_01,ok,6547,96,200.0,,4,1,1024,0,,,,
+motor_02,ok,4206,8,200.0,,4,1,1024,0,,,,
+reliability_01,ok,37220,37,200.0,,2,2,1024,0,,,,
+reliability_02,ok,34526,27,1000.0,,2,2,1024,1024,72.33557629558582,178.0100774383545,0.0,0.0
+sleep_01,ok,123519,136,200.0,,5,5,1024,0,,,,
+sleep_02,ok,78898,89,200.0,,5,4,1024,0,,,,
+ssvep_01,ok,10080,63,200.0,,40,1,1024,0,,,,
+ssvep_02,ok,7440,31,200.0,,40,1,1024,0,,,,
+stimulus_01,ok,26820,30,200.0,,2,2,1024,0,,,,
+stimulus_02,ok,74714,3,200.0,,4,3,1024,0,,,,
