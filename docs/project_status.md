@@ -7,8 +7,10 @@
 | 双 H20 申请、COS 输出持久化 | 团队已验证 | Phase 0 任务说明 |
 | 实际 CPU / 内存配额、双卡 NCCL | 待验证 | 需要获准的环境内检查 |
 | 公共训练索引与 Lance | 本阶段已核对各任务汇总计数 | [报告生成方式](data_overview.md)，逐 sample_id 核验待做 |
+| Git 工作流 | Main-only | 日常从 `main` 提交，发布按完整 commit，已验收里程碑按需打标签 |
 | Git SHA → ZIP → 本地同步目录 | Phase 0 实现 | [部署脚本](../scripts/deploy.py) 与通过的本地模拟验收 |
 | COS 至 TI-ONE 执行本阶段 ZIP | 待平台验收 | [部署指南](deployment.md) |
+| 有限批次调度 | 本地模拟验收 | [批次清单、配置快照和回执](orchestration.md)，实际 TI-ONE 执行待验证 |
 | E01–E04 | Planned | [实验登记](../experiments/README.md) |
 
 ## E01 启动条件

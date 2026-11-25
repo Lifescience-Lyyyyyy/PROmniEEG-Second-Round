@@ -19,6 +19,8 @@ RELEASE_FILES = (
     "scripts/inspect_omnieeg.py",
     "src/omnieeg/__init__.py",
 )
+# Additional members are included once present, preserving byte-identical older releases.
+OPTIONAL_RELEASE_FILES = ("scripts/run_batch.py",)
 
 
 def git(*args):
@@ -35,14 +37,15 @@ def sha256(path):
 
 def build_zip(commit, destination):
     tree = {}
-    for entry in git("ls-tree", "-z", commit, "--", *RELEASE_FILES).split(b"\0"):
+    for entry in git("ls-tree", "-z", commit, "--", *RELEASE_FILES, *OPTIONAL_RELEASE_FILES).split(b"\0"):
         if entry:
             header, name = entry.split(b"\t", 1)
             mode, kind, object_id = header.decode("ascii").split()
             tree[name.decode("utf-8")] = (mode, kind, object_id)
 
+    members = RELEASE_FILES + tuple(name for name in OPTIONAL_RELEASE_FILES if name in tree)
     with ZipFile(destination, "w", compression=ZIP_STORED) as archive:
-        for name in RELEASE_FILES:
+        for name in members:
             mode, kind, object_id = tree.get(name, ("", "", ""))
             if kind != "blob" or mode not in {"100644", "100755"}:
                 raise ValueError(f"{commit}: missing or non-regular release file: {name}")
@@ -57,7 +60,7 @@ def build_zip(commit, destination):
             archive.writestr(member, payload)
 
     with ZipFile(destination) as archive:
-        if tuple(archive.namelist()) != RELEASE_FILES or archive.testzip() is not None:
+        if tuple(archive.namelist()) != members or archive.testzip() is not None:
             raise ValueError("Release ZIP failed the member or CRC check")
 
 

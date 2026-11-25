@@ -1,6 +1,6 @@
-experiment_id,run_id,git_commit,backbone,pretrained_weight_version,dataset,adaptation_method,config_path,split_version,random_seed,status,validation_bacc,training_time,peak_gpu_memory,output_path,notes
-E00,,,,,,,,,,phase0,,,,,Phase 0 infrastructure and count audit
-E01,,,CBraMod,,,,,,,planned,,,,,Baseline
-E02,,,,,,,,,,planned,,,,,Other foundation model baselines
-E03,,,,,,,,,,planned,,,,,Unified benchmark and backbone selection
-E04,,,,,,,,,,planned,,,,,Reserved for the research plan
+experiment_id,run_id,git_commit,backbone,pretrained_weight_version,dataset,adaptation_method,config_path,split_version,random_seed,status,validation_bacc,training_time,peak_gpu_memory,output_path,notes,source_archive_sha256,dataset_version,config_snapshot,metrics_path,checkpoint_path
+E00,,,,,,,,,,phase0,,,,,Phase 0 infrastructure and count audit,,,,,
+E01,,,CBraMod,,,,,,,planned,,,,,Baseline,,,,,
+E02,,,,,,,,,,planned,,,,,Other foundation model baselines,,,,,
+E03,,,,,,,,,,planned,,,,,Unified benchmark and backbone selection,,,,,
+E04,,,,,,,,,,planned,,,,,Reserved for the research plan,,,,,

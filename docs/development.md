@@ -13,13 +13,21 @@ python -m unittest discover -s tests
 
 Phase 0 的部署、JSON 校验和环境检查支持标准库。Matplotlib 用于报告图表，安装 `report` extra 后可运行完整测试。读取官方 Lance 需要 TI-ONE 镜像里的 PyLance。对安装环境、临时输入和模拟数据使用独立目录。
 
+## Main-only 工作流
+
+1. 开发前运行 `git status --short --branch`，确认现有改动归属，再切换到 `main` 并执行 `git pull --ff-only origin main`。出现分叉时先查看本地和远程提交，保留双方工作再整合。
+2. 日常开发、修复、文档和 Benchmark 直接使用 `main`。多 Agent 按模块划分，避免并行修改同一文件。高风险重构或需要隔离时可用临时分支，确认合并后可清理本地分支。清理远程分支须另得用户批准。
+3. 执行必要测试、检查 `git diff`、暂存区与待推送提交，写明 commit 的变更目的，然后用 `git push origin main` 推送。禁止 force push 和擅自重写历史。
+
+将 Backbone、训练策略、LoRA、超参数和消融项保存在 YAML 或 JSON 配置中，模型实现放到可复用模块。实际运行固定一个完整 commit 和配置快照。提交时可用 Git Tag 记录已验收的里程碑，例如 `v0.1-infrastructure`、`v0.2-data`、`v0.3-benchmark`、`v0.4-backbone-selection`、`v0.5-dante`、`v0.9-submission-rc`、`v1.0-final`。
+
 ## 项目结构
 
 | 路径 | 用途 |
 | --- | --- |
 | `src/omnieeg/` | 研究代码软件包。数据接入、backbones、heads、training、evaluation 和 utils 随实现加入，当前 Planned。 |
 | `configs/` | 已审阅的 dataset、model、experiment 配置，详见 [配置约定](../configs/README.md)。 |
-| `scripts/` | 环境检查、Lance 检查、数据报告及代码发布。 |
+| `scripts/` | 环境检查、Lance 检查、数据报告、代码发布和 [有限批次调度](orchestration.md)。 |
 | `docs/` | 规则、数据口径、研发、部署和状态文档。 |
 | `experiments/` | 实验编号、运行登记和经许可的汇总。 |
 | `tests/` | 无真实 EEG 的本地验收。 |

@@ -1,6 +1,6 @@
 # GitHub、COS 与 TI-ONE 部署
 
-GitHub 是正式代码来源。工作流为本地开发与审查 → Git commit / push → 按 SHA 发布 ZIP → COSBrowser 自动同步 → TI-ONE 任务式建模 → COS 独立实验输出。
+GitHub 是正式代码来源。工作流为在 `main` 开发与审查 → 提交并推送 `main` → 按 SHA 发布 ZIP → COSBrowser 自动同步 → TI-ONE 任务式建模 → COS 独立实验输出。
 
 ## 本地目录和发布
 
@@ -39,7 +39,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath $DownloadedZip
 
 在已有权限的任务配置中选择团队 COS 源和固定代码路径，使指定 ZIP 可在 `/opt/ml/code/source_<完整commit>.zip` 访问。如果代码包配置会自动解压，可使用任务存储设置将同一 COS 源挂到代码路径，并确保任务实际能读取原 ZIP，从而保留启动前的 SHA-256 校验。当前启动命令根据平台实际挂载调整路径，始终固定对象键。
 
-复制发布回执中的命令。以下是同一流程的模板。使用完整 SHA-256 和 commit 替换字符串。Phase 0 检查完即可结束。E01 等后续任务经授权后，在同一个临时解压目录运行该 commit 中已评审的入口和固定配置，并绑定新的 run ID。
+复制发布回执中的命令。以下是同一流程的模板。使用完整 SHA-256 和 commit 替换字符串。Phase 0 检查完即可结束。E01 等后续任务经授权后，可在同一临时解压目录 [运行固定批次](orchestration.md)，给每次实验分配新的运行 ID。
 
 ```bash
 set -eu
@@ -53,12 +53,12 @@ cd "$workdir"
 python scripts/check_env.py --tione
 ```
 
-每个训练任务单独选输出前缀 `omnieeg/outputs/<experiment_id>/<run_id>/`。任务内保存配置、版本、种子、日志和指标到 `/opt/ml/output` 下该 run 的专有目录，记录 COS 最终路径。训练记录和 checkpoint 要保存在队伍授权范围。已验证 COS 输出可跨任务保留，实际 CPU、内存配额和双卡 NCCL 通信仍待验证。
+独立训练任务单独选输出前缀 `omnieeg/outputs/<experiment_id>/<run_id>/`。任务内保存配置、版本、种子、日志和指标到 `/opt/ml/output` 下该 run 的专有目录，记录 COS 最终路径。训练记录和 checkpoint 要保存在队伍授权范围。批量任务使用独立批次前缀并为每次运行建立子目录和回执。已验证 COS 输出可跨任务保留，实际 CPU、内存配额和双卡 NCCL 通信仍待验证。
 
 [腾讯云 TI-ONE 创建任务说明](https://intl.cloud.tencent.com/zh/document/product/1141/69602)
 
 ## 排队安全与回退
 
-在创建任务时固定 Git commit、COS 完整对象键、ZIP SHA-256、镜像、入口和配置。禁止共享 `latest`、覆盖已发布对象或依靠队列何时启动。若排队期间对象变化，启动校验会失败。回退时从已核验的旧回执选择旧版本，创建新的 run 和输出位置。云端临时调试产生的修复回到本地提交并重新发布。
+在创建任务时固定 Git commit、COS 完整对象键、ZIP SHA-256、镜像、入口和配置。不同 commit 的 ZIP 可以共存并被不同任务引用。禁止使用 `latest.zip` 或覆盖已发布对象。若排队期间对象变化，启动校验会失败。回退时从已核验的旧回执选择旧版本，创建新的 run 和输出位置。云端临时调试产生的修复回到本地提交并重新发布。
 
 TI-ONE API 密钥、查询和平台 Git 存储库创建权限受限。使用既有任务式建模和 COSBrowser 权限。任务不依赖 GitHub、Hugging Face 或外连安装。最终比赛材料的官网交付见 [比赛规则](competition_rules.md)。

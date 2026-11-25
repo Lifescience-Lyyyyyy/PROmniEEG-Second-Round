@@ -12,7 +12,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from deploy import RELEASE_FILES
+from deploy import OPTIONAL_RELEASE_FILES, RELEASE_FILES
 from generate_data_overview import ALIASES, META_COLUMNS, TRACKS
 
 
@@ -104,7 +104,8 @@ class PhaseZeroTests(unittest.TestCase):
             command("git", "config", "user.email", "phase0@example.invalid", cwd=repo)
             command("git", "config", "core.autocrlf", "false", cwd=repo)
             command("git", "config", "commit.gpgsign", "false", cwd=repo)
-            for name in (*RELEASE_FILES, ".gitignore", "scripts/deploy.py"):
+            files = RELEASE_FILES + OPTIONAL_RELEASE_FILES
+            for name in (*files, ".gitignore", "scripts/deploy.py"):
                 target = repo / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / name, target)
@@ -135,7 +136,7 @@ class PhaseZeroTests(unittest.TestCase):
             archive = release / f"source_{head}.zip"
             before = archive.read_bytes()
             with ZipFile(archive) as package:
-                self.assertEqual(tuple(package.namelist()), RELEASE_FILES)
+                self.assertEqual(tuple(package.namelist()), files)
                 self.assertIsNone(package.testzip())
                 self.assertEqual(package.read("scripts/check_env.py"), (repo / "scripts/check_env.py").read_bytes())
             command(*deploy, cwd=repo)
