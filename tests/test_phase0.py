@@ -126,17 +126,24 @@ class PhaseZeroTests(unittest.TestCase):
             checked = command("git", "check-ignore", "configs/models/toy.json",
                               "tests/fixtures/toy.jsonl", cwd=repo, succeeds=False)
             self.assertEqual(checked.returncode, 1)
+            demo = repo / "configs/batches/example.json"
+            demo.parent.mkdir(parents=True, exist_ok=True)
+            demo.write_text("[]\n", encoding="utf-8")
             command("git", "add", "--all", cwd=repo)
             command("git", "commit", "-qm", "Test snapshot", cwd=repo)
             head = command("git", "rev-parse", "HEAD", cwd=repo).stdout.strip()
             deploy = (sys.executable, "scripts/deploy.py", "--deploy-dir", str(release))
-            result = command(*deploy, cwd=repo)
+            result = command(*deploy, "--member", "member_a",
+                             "--batch", "configs/batches/example.json", cwd=repo)
             self.assertIn(f"version={head}", result.stdout)
             self.assertIn(f"/opt/ml/code/source_{head}.zip", result.stdout)
+            self.assertIn("--member member_a --batch configs/batches/example.json", result.stdout)
             archive = release / f"source_{head}.zip"
             before = archive.read_bytes()
             with ZipFile(archive) as package:
-                self.assertEqual(tuple(package.namelist()), files)
+                self.assertEqual(tuple(package.namelist()), files + (
+                    "configs/batches/example.json", "configs/models/toy.json",
+                ))
                 self.assertIsNone(package.testzip())
                 self.assertEqual(package.read("scripts/check_env.py"), (repo / "scripts/check_env.py").read_bytes())
             command(*deploy, cwd=repo)

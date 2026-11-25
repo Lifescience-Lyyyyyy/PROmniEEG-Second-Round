@@ -1,20 +1,31 @@
 # OmniEEG Challenge 2026 · Team 22
 
-本仓库支持复赛 7 个赛道、14 个匿名任务的 EEG Foundation Model Benchmark。Phase 0 建立规则索引、数据核验、可复现的实验登记和按 commit 发布的代码包。首轮基线计划从 CBraMod 开始，候选包括 REVE、LaBraM、EEGPT 及经核实符合复赛要求的其他公开权重。
+## 比赛
 
-| 文档 | 内容 |
-| --- | --- |
-| [比赛规则](docs/competition_rules.md) | 提交、Predictor API、训练边界及待答疑条款 |
-| [数据概览](docs/data_overview.md) | 各任务的存储通道数和窗口时长图 |
-| [研发指南](docs/development.md) | 本地验证、项目结构及被试级划分 |
-| [部署指南](docs/deployment.md) | GitHub → 本地部署目录 → COS → TI-ONE |
-| [批次调度](docs/orchestration.md) | 固定代码包、批次清单及逐次运行回执 |
-| [项目状态](docs/project_status.md) | 已验证事项及开始 E01 前的检查 |
-| [实验登记](experiments/README.md) | 实验编号、运行目录和 [注册表](experiments/registry.csv) |
-| [Agent 约定](AGENTS.md) | 数据权限、分支工作流及实验可复现性 |
+我们参加复赛的 7 个赛道、14 个任务。最终材料和官方评测要求见[比赛规则](docs/competition_rules.md)。
 
-团队日常直接在 `main` 开发和提交。实验通过 YAML 或 JSON 配置管理，每次运行固定完整 commit 和 `source_<commit_sha>.zip` 的 SHA-256。已完成的研究里程碑可建立 Git Tag。
+## 数据
 
-团队使用 TI-ONE 任务式建模。已验证环境记录为 Python 3.12.3、PyTorch 2.7.1+cu128、CUDA 12.8、PyLance 11.0.0，最多 2 × NVIDIA H20。正式输入挂载在 `/opt/ml/input/data` 和 `/opt/ml/input/metadata`，代码与输出分别位于 `/opt/ml/code` 和 `/opt/ml/output`。
+已核对 439,423 个训练窗口。[统计表和四张图](docs/data_overview.md)覆盖数据规模、通道数、窗口时长和类别数。
 
-[脚本](scripts/)、[研究包](src/omnieeg/)、[配置约定](configs/README.md)、[第三方权重登记说明](third_party/README.md)及[提交包说明](submission/README.md)均从仓库根目录访问。模型、训练和正式数据适配标记为 Planned。
+## 进度与成绩
+
+- **E00**　数据概览、独立代码发布、双卡批次调度和成绩汇总入口已就绪。
+- **E01**　CBraMod 首轮基线待跑通。先核对权重、被试级划分和评测口径，再验证双卡通信及 COS 运行时可见性。
+- **成绩**　本仓库尚未登记正式 Benchmark 成绩。[实验记录](experiments/registry.csv)
+
+## 三人分工
+
+| 成员 | 建议负责 | COS 同步前缀 |
+| --- | --- | --- |
+| A | 数据划分与评测核对 | `code/member_a/` |
+| B | 骨干、训练与基线 | `code/member_b/` |
+| C | 发布、运行和成绩汇总 | `code/member_c/` |
+
+## 三个操作
+
+1. **发布**　从本地 commit 打包代码、批次清单和配置，由各自的 COSBrowser 同步目录上传。
+2. **运行**　在 TI-ONE 使用发布命令启动固定批次，查看每次运行的日志与回执。
+3. **汇总**　下载本队 COS 输出，汇总各成员的 bACC、状态和产物路径。
+
+[同步设置和三条命令](docs/deployment.md) · [批次配置和续训](docs/orchestration.md)

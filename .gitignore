@@ -2,6 +2,10 @@
 /data/
 /metadata/
 /local_resources/
+/configs/local/
+*.local.yaml
+*.local.yml
+*.local.json
 /public_evaluation/
 /复赛材料与规则/
 public_train_window_metadata/
@@ -13,6 +17,9 @@ track_windows.svg
 channel_duration.svg
 class_counts.svg
 !/docs/figures/channel_duration.svg
+!/docs/figures/class_counts.svg
+!/docs/figures/track_windows.svg
+!/docs/figures/training_windows.svg
 /02_metadata/
 /toy_data/
 *.lance
