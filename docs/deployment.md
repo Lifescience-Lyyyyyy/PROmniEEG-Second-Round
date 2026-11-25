@@ -23,7 +23,7 @@ python scripts/deploy.py --member member_a --deploy-dir /mnt/d/OmniEEG-sync/memb
   --batch configs/batches/baseline.json
 ```
 
-脚本只读取 commit 中的白名单文件。代码路径为 `src/omnieeg/` 及已审核的工具和训练入口，配置路径为 `configs/{batches,datasets,models,experiments}/`。ZIP 在同步目录外完成校验，随后原子交付。同名异内容会报错。回退时直接选旧回执中的 ZIP 与 SHA-256。
+脚本只读取 commit 中的白名单文件。代码路径为 `src/omnieeg/`、`benchmark/` 的运行模块及已审核的工具和训练入口，配置路径为 `configs/{batches,datasets,models,experiments}/`。ZIP 在同步目录外完成校验，随后原子交付。同名异内容会报错。回退时直接选旧回执中的 ZIP 与 SHA-256。
 
 ## 2. 运行
 

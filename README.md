@@ -11,7 +11,7 @@
 ## 进度与成绩
 
 - **E00**　数据概览、独立代码发布、双卡批次调度和成绩汇总入口已就绪。
-- **E01**　CBraMod 首轮基线待跑通。先核对权重、被试级划分和评测口径，再验证双卡通信及 COS 运行时可见性。
+- **E01**　统一 DataLoader、被试级划分、Linear Probe 和 Checkpoint 评测已实现。真实 14 个任务待在 TI-ONE 验证。
 - **成绩**　本仓库尚未登记正式 Benchmark 成绩。[实验记录](experiments/registry.csv)
 
 ## 三人分工
@@ -29,3 +29,14 @@
 3. **汇总**　下载本队 COS 输出，汇总各成员的 bACC、状态和产物路径。
 
 [同步设置和三条命令](docs/deployment.md) · [批次配置和续训](docs/orchestration.md)
+
+## E01 数据检查
+
+在 TI-ONE 解压发布包，在解压目录执行：
+
+```bash
+python -m benchmark check-data --dataset all
+python -m benchmark prepare-splits --seed 42
+```
+
+[模型接入、评测与 TensorBoard](benchmark/README.md)

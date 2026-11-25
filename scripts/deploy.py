@@ -21,7 +21,22 @@ RELEASE_FILES = (
     "src/omnieeg/__init__.py",
 )
 # Additional members are included once present, preserving byte-identical older releases.
-OPTIONAL_RELEASE_FILES = ("scripts/run_batch.py", "scripts/summarize_results.py")
+OPTIONAL_RELEASE_FILES = (
+    "scripts/run_batch.py",
+    "scripts/summarize_results.py",
+    "benchmark/__init__.py",
+    "benchmark/__main__.py",
+    "benchmark/checkpoints.py",
+    "benchmark/evaluator.py",
+    "benchmark/features.py",
+    "benchmark/linear_probe.py",
+    "benchmark/loader.py",
+    "benchmark/logger.py",
+    "benchmark/metrics.py",
+    "benchmark/qc.py",
+    "benchmark/smoke_test.py",
+    "benchmark/split.py",
+)
 
 
 def git(*args):
