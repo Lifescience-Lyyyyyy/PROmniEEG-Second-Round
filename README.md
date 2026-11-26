@@ -6,13 +6,13 @@
 
 ## 数据
 
-覆盖 14 个任务、439,423 个训练窗口。[数据概览](docs/data_overview.md)包含被试和标签分布、存储形状，以及 14 个任务的信号频谱和按类别汇总图。
+覆盖 14 个任务、439,423 个训练窗口。[数据概览](docs/data_overview.md)包含被试和标签分布、存储形状，以及 14 个任务的信号频谱和按类别汇总图。[电极与模型适配](docs/electrodes.md)记录各任务的标准电极、双极导联、近邻策略和待确认的帽型。
 
 ## 进度与成绩
 
 - **E00**　数据概览、独立代码发布、双卡批次调度和成绩汇总入口已就绪。
-- **E01**　统一 DataLoader、被试级划分、Linear Probe 和 Checkpoint 评测已实现。真实 14 个任务待在 TI-ONE 验证。
-- **成绩**　本仓库尚未登记正式 Benchmark 成绩。[实验记录](experiments/registry.csv)
+- **E01**　统一 DataLoader、被试级划分、Linear Probe 和 Checkpoint 评测已实现。第一轮 TI-ONE 冻结骨干基线已完成汇总。
+- **成绩**　第一轮内部验证共 15 个模型、171 项成功运行。[论文式图表与结果](docs/evaluation_round1.md) · [实验记录](experiments/registry.csv)
 
 ## 三人分工
 
