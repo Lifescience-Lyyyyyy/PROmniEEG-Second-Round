@@ -1,0 +1,225 @@
+model,model_display,task,method,status,bacc,accuracy,macro_f1,best_epoch,precision,class_count,train_windows,val_windows,split_id,seed,fm_dimension,spectral_dimension,fused_dimension
+spectral,Spectral only,reliability_01,spectral_only,succeeded,0.7339021010398763,0.733879634605051,0.7320146228717117,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,,1044,1044
+spectral,Spectral only,reliability_02,spectral_only,succeeded,0.40847045173264723,0.41491672700941346,0.4008232049353806,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,,936,936
+spectral,Spectral only,disease_01,spectral_only,succeeded,0.6179264693362091,0.6276455026455027,0.6184281007064801,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,,342,342
+spectral,Spectral only,disease_02,spectral_only,succeeded,0.7751222472524155,0.803886925795053,0.7815469670891357,2,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,,360,360
+spectral,Spectral only,sleep_01,spectral_only,succeeded,0.6561796093512303,0.7101073526433056,0.6543671223968546,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,,72,72
+spectral,Spectral only,sleep_02,spectral_only,succeeded,0.6930118200662236,0.7446714031971581,0.6959937580335926,10,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,,108,108
+spectral,Spectral only,emotion_01,spectral_only,succeeded,0.19570707070707072,0.2002164502164502,0.1847565360555611,7,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,,612,612
+spectral,Spectral only,emotion_02,spectral_only,succeeded,0.5420403190178035,0.5417925478348439,0.5371061565331804,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,,1116,1116
+spectral,Spectral only,stimulus_01,spectral_only,succeeded,0.37386600083229293,0.37225325884543764,0.31607938665227664,10,fp32,2,21450,5370,public_alias_20261118_001-subject80-v2-seed42,42,,2304,2304
+spectral,Spectral only,stimulus_02,spectral_only,skipped_excluded,,,,,,,,,,,,,
+spectral,Spectral only,motor_01,spectral_only,succeeded,0.37345884608635416,0.3735676088617265,0.3756275812096158,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,,1152,1152
+spectral,Spectral only,motor_02,spectral_only,succeeded,0.3022930790622384,0.30267379679144385,0.23150222102671625,10,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,,396,396
+spectral,Spectral only,ssvep_01,spectral_only,succeeded,0.0326923076923077,0.032692307692307694,0.031383106404857294,6,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,,1080,1080
+spectral,Spectral only,ssvep_02,spectral_only,succeeded,0.06458333333333333,0.06458333333333334,0.05654646216137571,6,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,,1080,1080
+uni-dmfm,Uni-DMFM Base,reliability_01,spectral_fusion,succeeded,0.744116214185475,0.7440891993551854,0.7414859690325756,1,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,384,1044,1428
+uni-dmfm,Uni-DMFM Base,reliability_02,spectral_fusion,succeeded,0.5025957712532608,0.5160028964518465,0.46734374099794807,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,384,936,1320
+uni-dmfm,Uni-DMFM Base,disease_01,spectral_fusion,succeeded,0.6576574339472714,0.6646825396825397,0.6582776674489981,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,384,342,726
+uni-dmfm,Uni-DMFM Base,disease_02,spectral_fusion,succeeded,0.7588941032183039,0.7906360424028268,0.76325076178147,2,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,384,360,744
+uni-dmfm,Uni-DMFM Base,sleep_01,spectral_fusion,succeeded,0.7536389458889505,0.7851326716629532,0.7543543470383531,8,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,384,72,456
+uni-dmfm,Uni-DMFM Base,sleep_02,spectral_fusion,succeeded,0.7484808432691155,0.7933900025374271,0.7572765044707441,8,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,384,108,492
+uni-dmfm,Uni-DMFM Base,emotion_01,spectral_fusion,succeeded,0.21618967452300789,0.22023809523809523,0.20160269963174718,10,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,384,612,996
+uni-dmfm,Uni-DMFM Base,emotion_02,spectral_fusion,succeeded,0.5806882091777562,0.5800604229607251,0.5759064492995836,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,384,1116,1500
+uni-dmfm,Uni-DMFM Base,stimulus_01,spectral_fusion,succeeded,0.34862879733666247,0.346927374301676,0.28109664446567306,9,fp32,2,21450,5370,public_alias_20261118_001-subject80-v2-seed42,42,384,2304,2688
+uni-dmfm,Uni-DMFM Base,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+uni-dmfm,Uni-DMFM Base,motor_01,spectral_fusion,succeeded,0.3949699136095711,0.3949579831932773,0.3951514763929991,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,384,1152,1536
+uni-dmfm,Uni-DMFM Base,motor_02,spectral_fusion,succeeded,0.31974143791439935,0.31978609625668447,0.2441234628888514,5,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,384,396,780
+uni-dmfm,Uni-DMFM Base,ssvep_01,spectral_fusion,succeeded,0.04134615384615385,0.041346153846153845,0.0394696600475016,5,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,384,1080,1464
+uni-dmfm,Uni-DMFM Base,ssvep_02,spectral_fusion,succeeded,0.08611111111111111,0.08611111111111111,0.08389429348739566,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,384,1080,1464
+eegpt,EEGPT,reliability_01,spectral_fusion,succeeded,0.7243708946103244,0.7243417517463729,0.7210717357363938,7,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,2048,1044,3092
+eegpt,EEGPT,reliability_02,spectral_fusion,succeeded,0.4821468303908314,0.49138305575669805,0.46678758205632503,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,2048,936,2984
+eegpt,EEGPT,disease_01,spectral_fusion,succeeded,0.6931669835684082,0.7083333333333334,0.6947458389851964,3,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,2048,342,2390
+eegpt,EEGPT,disease_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+eegpt,EEGPT,sleep_01,spectral_fusion,succeeded,0.7139605012065232,0.7425967186550537,0.7004248373279366,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,2048,72,2120
+eegpt,EEGPT,sleep_02,spectral_fusion,succeeded,0.7403908705135601,0.7787363613296118,0.7467060619083312,7,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,2048,108,2156
+eegpt,EEGPT,emotion_01,spectral_fusion,succeeded,0.20131874298540964,0.2012987012987013,0.19314977252432566,7,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,2048,612,2660
+eegpt,EEGPT,emotion_02,spectral_fusion,succeeded,0.5598403453796269,0.5589123867069486,0.5580491925074117,10,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,2048,1116,3164
+eegpt,EEGPT,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+eegpt,EEGPT,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+eegpt,EEGPT,motor_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+eegpt,EEGPT,motor_02,spectral_fusion,succeeded,0.295888845683703,0.2962566844919786,0.21259654560238872,10,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,2048,396,2444
+eegpt,EEGPT,ssvep_01,spectral_fusion,succeeded,0.04086538461538462,0.040865384615384616,0.03972901350551426,6,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,2048,1080,3128
+eegpt,EEGPT,ssvep_02,spectral_fusion,succeeded,0.11319444444444444,0.11319444444444444,0.1047838435348202,5,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,2048,1080,3128
+lead,LEAD,reliability_01,spectral_fusion,succeeded,0.7285301614065056,0.7285061794734013,0.7263353131151196,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,128,1044,1172
+lead,LEAD,reliability_02,spectral_fusion,succeeded,0.48632622476525045,0.49630702389572773,0.46806666574524747,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,128,936,1064
+lead,LEAD,disease_01,spectral_fusion,succeeded,0.6996587393932514,0.7096560846560847,0.7012926757375226,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,128,342,470
+lead,LEAD,disease_02,spectral_fusion,succeeded,0.7639857529128049,0.7950530035335689,0.7690251041314871,9,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,128,360,488
+lead,LEAD,sleep_01,spectral_fusion,succeeded,0.7031570421690565,0.7434069272837756,0.7027143702610312,6,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,128,72,200
+lead,LEAD,sleep_02,spectral_fusion,succeeded,0.7303552311360467,0.7667470185232175,0.7330058550446539,7,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,128,108,236
+lead,LEAD,emotion_01,spectral_fusion,succeeded,0.21436588103254772,0.21699134199134198,0.20456112506363106,10,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,128,612,740
+lead,LEAD,emotion_02,spectral_fusion,succeeded,0.551179857182504,0.5508559919436052,0.5505976659201417,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,128,1116,1244
+lead,LEAD,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+lead,LEAD,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+lead,LEAD,motor_01,spectral_fusion,succeeded,0.37654314062114325,0.37738731856378915,0.37451879020406476,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,128,1152,1280
+lead,LEAD,motor_02,spectral_fusion,succeeded,0.27024638630216485,0.27058823529411763,0.19481823262973577,4,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,128,396,524
+lead,LEAD,ssvep_01,spectral_fusion,succeeded,0.04278846153846154,0.04278846153846154,0.04183905386559422,3,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,128,1080,1208
+lead,LEAD,ssvep_02,spectral_fusion,succeeded,0.08402777777777777,0.08402777777777778,0.08220233395199081,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,128,1080,1208
+neurolm,NeuroLM,reliability_01,spectral_fusion,succeeded,0.7411658666036058,0.7411337990327781,0.7374054181564006,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,768,1044,1812
+neurolm,NeuroLM,reliability_02,spectral_fusion,succeeded,0.43096618290865973,0.4382331643736423,0.4212157835324801,7,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,768,936,1704
+neurolm,NeuroLM,disease_01,spectral_fusion,succeeded,0.682354485342112,0.6898148148148148,0.6832913885545464,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,768,342,1110
+neurolm,NeuroLM,disease_02,spectral_fusion,succeeded,0.7672790414671576,0.7977031802120141,0.772766280475351,5,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,768,360,1128
+neurolm,NeuroLM,sleep_01,spectral_fusion,succeeded,0.708856142705631,0.7515495240024306,0.7032825585111234,6,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,768,72,840
+neurolm,NeuroLM,sleep_02,spectral_fusion,succeeded,0.7358971226109237,0.7744861710225831,0.7376284417832922,6,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,768,108,876
+neurolm,NeuroLM,emotion_01,spectral_fusion,succeeded,0.22025813692480362,0.22402597402597402,0.2131803440620023,7,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,768,612,1380
+neurolm,NeuroLM,emotion_02,spectral_fusion,succeeded,0.5618850425796436,0.5622692178583417,0.5622643089391718,7,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,768,1116,1884
+neurolm,NeuroLM,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+neurolm,NeuroLM,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+neurolm,NeuroLM,motor_01,spectral_fusion,succeeded,0.3834567109836587,0.3842627960275019,0.381978490457024,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,768,1152,1920
+neurolm,NeuroLM,motor_02,spectral_fusion,succeeded,0.33263496645248336,0.332620320855615,0.2606946143528131,10,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,768,396,1164
+neurolm,NeuroLM,ssvep_01,spectral_fusion,succeeded,0.04134615384615385,0.041346153846153845,0.03492744785110565,1,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,768,1080,1848
+neurolm,NeuroLM,ssvep_02,spectral_fusion,succeeded,0.11388888888888889,0.11388888888888889,0.11213336789368773,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,768,1080,1848
+braincodes,BrainCodes,reliability_01,spectral_fusion,succeeded,0.7332304551924623,0.7332079527135948,0.7313321648728683,6,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,128,1044,1172
+braincodes,BrainCodes,reliability_02,spectral_fusion,succeeded,0.4340093965422568,0.44112961622013036,0.42478368022850466,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,128,936,1064
+braincodes,BrainCodes,disease_01,spectral_fusion,succeeded,0.6880551692822885,0.701058201058201,0.6896410789248535,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,128,342,470
+braincodes,BrainCodes,disease_02,spectral_fusion,succeeded,0.7759674134419552,0.8056537102473498,0.7824073588670923,2,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,128,360,488
+braincodes,BrainCodes,sleep_01,spectral_fusion,succeeded,0.71144495182684,0.7576665991492809,0.7146672322511646,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,128,72,200
+braincodes,BrainCodes,sleep_02,spectral_fusion,succeeded,0.7217145334643069,0.7685232174574981,0.7246127912676724,9,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,128,108,236
+braincodes,BrainCodes,emotion_01,spectral_fusion,succeeded,0.22264309764309761,0.22835497835497837,0.21504141351001277,9,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,128,612,740
+braincodes,BrainCodes,emotion_02,spectral_fusion,succeeded,0.5421863688178047,0.5424639140651225,0.5445955692239952,7,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,128,1116,1244
+braincodes,BrainCodes,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+braincodes,BrainCodes,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+braincodes,BrainCodes,motor_01,spectral_fusion,succeeded,0.37852758849909085,0.3789152024446142,0.37603776345552264,9,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,128,1152,1280
+braincodes,BrainCodes,motor_02,spectral_fusion,succeeded,0.3219834845174024,0.32192513368983955,0.27854926144150055,7,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,128,396,524
+braincodes,BrainCodes,ssvep_01,spectral_fusion,succeeded,0.03221153846153847,0.03221153846153846,0.028664342517463904,2,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,128,1080,1208
+braincodes,BrainCodes,ssvep_02,spectral_fusion,succeeded,0.07708333333333332,0.07708333333333334,0.07345615410525312,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,128,1080,1208
+labram-atom-l,LaBraM Atom-L*,reliability_01,spectral_fusion,succeeded,0.7411688261908748,0.7411337990327781,0.7366717715321067,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,400,1044,1444
+labram-atom-l,LaBraM Atom-L*,reliability_02,spectral_fusion,succeeded,0.5082846214533191,0.5222302679217958,0.47008755039753564,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,400,936,1336
+labram-atom-l,LaBraM Atom-L*,disease_01,spectral_fusion,succeeded,0.6614318755853223,0.6673280423280423,0.6618179150204878,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,400,342,742
+labram-atom-l,LaBraM Atom-L*,disease_02,spectral_fusion,succeeded,0.7545824847250509,0.7871024734982333,0.7582617587455684,4,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,400,360,760
+labram-atom-l,LaBraM Atom-L*,sleep_01,spectral_fusion,succeeded,0.7319908088880221,0.7731820943893053,0.7363635358858557,8,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,400,72,472
+labram-atom-l,LaBraM Atom-L*,sleep_02,spectral_fusion,succeeded,0.7267837605960021,0.7766429840142096,0.7330953244318398,7,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,400,108,508
+labram-atom-l,LaBraM Atom-L*,emotion_01,spectral_fusion,succeeded,0.22138047138047137,0.2278138528138528,0.2140588404446494,6,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,400,612,1012
+labram-atom-l,LaBraM Atom-L*,emotion_02,spectral_fusion,succeeded,0.5662132168114248,0.5652903658945955,0.562416110138854,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,400,1116,1516
+labram-atom-l,LaBraM Atom-L*,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+labram-atom-l,LaBraM Atom-L*,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+labram-atom-l,LaBraM Atom-L*,motor_01,spectral_fusion,succeeded,0.3939850196955646,0.3941940412528648,0.3956699026872531,9,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,400,1152,1552
+labram-atom-l,LaBraM Atom-L*,motor_02,spectral_fusion,succeeded,0.33503549878976313,0.3358288770053476,0.277271267092179,7,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,400,396,796
+labram-atom-l,LaBraM Atom-L*,ssvep_01,spectral_fusion,succeeded,0.04326923076923077,0.04326923076923077,0.036927421263142524,4,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,400,1080,1480
+labram-atom-l,LaBraM Atom-L*,ssvep_02,spectral_fusion,succeeded,0.11527777777777778,0.11527777777777778,0.11166423768937819,10,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,400,1080,1480
+codebrain,CodeBrain,reliability_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,reliability_02,spectral_fusion,succeeded,0.502075885420442,0.5161477190441709,0.462471265777886,7,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,200,936,1136
+codebrain,CodeBrain,disease_01,spectral_fusion,succeeded,0.6488385787666373,0.6501322751322751,0.6474861204336921,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,200,342,542
+codebrain,CodeBrain,disease_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,sleep_01,spectral_fusion,succeeded,0.6963982888608606,0.7437310107352644,0.6946721377790863,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,200,72,272
+codebrain,CodeBrain,sleep_02,spectral_fusion,succeeded,0.7437640681840458,0.7812737883785841,0.7480189693291287,6,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,200,108,308
+codebrain,CodeBrain,emotion_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,emotion_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+codebrain,CodeBrain,motor_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,motor_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,ssvep_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+codebrain,CodeBrain,ssvep_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+st-eegformer,ST-EEGFormer Small,reliability_01,spectral_fusion,succeeded,0.7137601606781584,0.7137291778613648,0.7098839626489202,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,512,1044,1556
+st-eegformer,ST-EEGFormer Small,reliability_02,spectral_fusion,succeeded,0.45904535758979503,0.468356263577118,0.44253809403826794,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,512,936,1448
+st-eegformer,ST-EEGFormer Small,disease_01,spectral_fusion,succeeded,0.6549791412435793,0.6587301587301587,0.6546673937522574,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,512,342,854
+st-eegformer,ST-EEGFormer Small,disease_02,spectral_fusion,succeeded,0.7670407427295055,0.7977031802120141,0.7724663059172558,7,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,512,360,872
+st-eegformer,ST-EEGFormer Small,sleep_01,spectral_fusion,succeeded,0.6945547097420682,0.7318209438930524,0.6877133556453574,8,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,512,72,584
+st-eegformer,ST-EEGFormer Small,sleep_02,spectral_fusion,succeeded,0.7387663548403152,0.7698553666582085,0.7399926500931792,10,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,512,108,620
+st-eegformer,ST-EEGFormer Small,emotion_01,spectral_fusion,succeeded,0.2037037037037037,0.20616883116883117,0.19604862111114008,2,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,512,612,1124
+st-eegformer,ST-EEGFormer Small,emotion_02,spectral_fusion,succeeded,0.5530942355700479,0.552870090634441,0.5485598833660053,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,512,1116,1628
+st-eegformer,ST-EEGFormer Small,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+st-eegformer,ST-EEGFormer Small,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+st-eegformer,ST-EEGFormer Small,motor_01,spectral_fusion,succeeded,0.3717667528856215,0.37203972498090143,0.37071865255064085,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,512,1152,1664
+st-eegformer,ST-EEGFormer Small,motor_02,spectral_fusion,succeeded,0.28495013279015813,0.28556149732620323,0.2076901055474287,2,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,512,396,908
+st-eegformer,ST-EEGFormer Small,ssvep_01,spectral_fusion,succeeded,0.038461538461538464,0.038461538461538464,0.035674159442700734,4,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,512,1080,1592
+st-eegformer,ST-EEGFormer Small,ssvep_02,spectral_fusion,succeeded,0.08541666666666667,0.08541666666666667,0.07853079915460717,5,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,512,1080,1592
+labram,LaBraM Base,reliability_01,spectral_fusion,succeeded,0.7384741580750209,0.7384470714669532,0.7357720351268004,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,200,1044,1244
+labram,LaBraM Base,reliability_02,spectral_fusion,succeeded,0.47756826124109636,0.489210716871832,0.4508045360680697,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,200,936,1136
+labram,LaBraM Base,disease_01,spectral_fusion,succeeded,0.6347695604052559,0.6408730158730159,0.6350493385009222,2,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,200,342,542
+labram,LaBraM Base,disease_02,spectral_fusion,succeeded,0.7548207834627031,0.7871024734982333,0.7585954554584848,6,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,200,360,560
+labram,LaBraM Base,sleep_01,spectral_fusion,succeeded,0.7053824143779044,0.751711565728175,0.7040323239138025,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,200,72,272
+labram,LaBraM Base,sleep_02,spectral_fusion,succeeded,0.7466735734044831,0.7850799289520426,0.751937876338254,8,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,200,108,308
+labram,LaBraM Base,emotion_01,spectral_fusion,succeeded,0.21576879910213245,0.22077922077922077,0.20351110304241662,8,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,200,612,812
+labram,LaBraM Base,emotion_02,spectral_fusion,succeeded,0.549212324616048,0.5491775763679086,0.5493460878862327,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,200,1116,1316
+labram,LaBraM Base,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+labram,LaBraM Base,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+labram,LaBraM Base,motor_01,spectral_fusion,succeeded,0.3886799961463043,0.38884644766997706,0.3889473356207951,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,200,1152,1352
+labram,LaBraM Base,motor_02,spectral_fusion,succeeded,0.29967240392760114,0.2994652406417112,0.2388555001304985,2,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,200,396,596
+labram,LaBraM Base,ssvep_01,spectral_fusion,succeeded,0.03798076923076923,0.03798076923076923,0.03310796015357644,4,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,200,1080,1280
+labram,LaBraM Base,ssvep_02,spectral_fusion,succeeded,0.08680555555555555,0.08680555555555555,0.08625371399975844,10,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,200,1080,1280
+brainomni,BrainOmni,reliability_01,spectral_fusion,succeeded,0.7159042733769316,0.7158785599140247,0.713262723212436,2,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,8192,1044,9236
+brainomni,BrainOmni,reliability_02,spectral_fusion,succeeded,0.4497984533175738,0.4545981173062998,0.44646477951510366,3,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,8192,936,9128
+brainomni,BrainOmni,disease_01,spectral_fusion,succeeded,0.6492110565598661,0.6521164021164021,0.648564762443439,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,8192,342,8534
+brainomni,BrainOmni,disease_02,spectral_fusion,succeeded,0.7882509190387983,0.8074204946996466,0.7946784258257759,1,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,8192,360,8552
+brainomni,BrainOmni,sleep_01,spectral_fusion,succeeded,0.6997035331106808,0.7446222402268584,0.6932850454588139,9,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,8192,72,8264
+brainomni,BrainOmni,sleep_02,spectral_fusion,succeeded,0.736143718038621,0.7693478812484141,0.7349468785847751,6,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,8192,108,8300
+brainomni,BrainOmni,emotion_01,spectral_fusion,succeeded,0.28296857463524133,0.28354978354978355,0.2806701204410123,10,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,8192,612,8804
+brainomni,BrainOmni,emotion_02,spectral_fusion,succeeded,0.5719686055853948,0.5720040281973817,0.5701339464014014,5,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,8192,1116,9308
+brainomni,BrainOmni,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+brainomni,BrainOmni,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+brainomni,BrainOmni,motor_01,spectral_fusion,succeeded,0.42436321679705413,0.4247517188693659,0.42476131380969334,7,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,8192,1152,9344
+brainomni,BrainOmni,motor_02,spectral_fusion,succeeded,0.36411307885506805,0.3625668449197861,0.3300113408362112,4,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,8192,396,8588
+brainomni,BrainOmni,ssvep_01,spectral_fusion,succeeded,0.051923076923076926,0.051923076923076926,0.04968181361748788,2,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,8192,1080,9272
+brainomni,BrainOmni,ssvep_02,spectral_fusion,succeeded,0.14375,0.14375,0.13908772465816996,4,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,8192,1080,9272
+cbramod,CBraMod,reliability_01,spectral_fusion,succeeded,0.7352532609057362,0.7352229983879635,0.7318326519024414,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,200,1044,1244
+cbramod,CBraMod,reliability_02,spectral_fusion,succeeded,0.5002790103021905,0.5154236060825489,0.4528562429547113,9,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,200,936,1136
+cbramod,CBraMod,disease_01,spectral_fusion,succeeded,0.6470861594346851,0.6541005291005291,0.6476229647358274,2,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,200,342,542
+cbramod,CBraMod,disease_02,spectral_fusion,succeeded,0.7627291242362526,0.7941696113074205,0.7675615892697414,6,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,200,360,560
+cbramod,CBraMod,sleep_01,spectral_fusion,succeeded,0.7015479434633074,0.7519546283167916,0.6955248849913965,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,200,72,272
+cbramod,CBraMod,sleep_02,spectral_fusion,succeeded,0.7359654256045208,0.7810834813499112,0.7445560005074041,10,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,200,108,308
+cbramod,CBraMod,emotion_01,spectral_fusion,succeeded,0.20426487093153758,0.20833333333333334,0.19251191054768166,10,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,200,612,812
+cbramod,CBraMod,emotion_02,spectral_fusion,succeeded,0.5481058566300979,0.5478348439073515,0.549760874234733,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,200,1116,1316
+cbramod,CBraMod,stimulus_01,spectral_fusion,succeeded,0.33678526841448186,0.33519553072625696,0.27745801990730184,10,fp32,2,21450,5370,public_alias_20261118_001-subject80-v2-seed42,42,200,2304,2504
+cbramod,CBraMod,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+cbramod,CBraMod,motor_01,spectral_fusion,succeeded,0.36849480286433917,0.3682200152788388,0.37044233748439676,9,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,200,1152,1352
+cbramod,CBraMod,motor_02,spectral_fusion,succeeded,0.3132584161109607,0.31336898395721924,0.23584904680923516,7,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,200,396,596
+cbramod,CBraMod,ssvep_01,spectral_fusion,succeeded,0.040865384615384616,0.040865384615384616,0.035790692374216795,4,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,200,1080,1280
+cbramod,CBraMod,ssvep_02,spectral_fusion,succeeded,0.07430555555555554,0.07430555555555556,0.07217825287672577,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,200,1080,1280
+seeeeg-dinov3,SeeEEG / DINOv3,reliability_01,spectral_fusion,succeeded,0.7411600196141233,0.7411337990327781,0.7386547916155279,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,768,1044,1812
+seeeeg-dinov3,SeeEEG / DINOv3,reliability_02,spectral_fusion,succeeded,0.42579271973154464,0.4333091962346126,0.4151104671426769,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,768,936,1704
+seeeeg-dinov3,SeeEEG / DINOv3,disease_01,spectral_fusion,succeeded,0.6891229389562108,0.6951058201058201,0.6897312893632572,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,768,342,1110
+seeeeg-dinov3,SeeEEG / DINOv3,disease_02,spectral_fusion,succeeded,0.7629674229739047,0.7941696113074205,0.7678741629358696,1,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,768,360,1128
+seeeeg-dinov3,SeeEEG / DINOv3,sleep_01,spectral_fusion,succeeded,0.679144203178235,0.7280534737694957,0.676784674352435,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,768,72,840
+seeeeg-dinov3,SeeEEG / DINOv3,sleep_02,spectral_fusion,succeeded,0.7085731013099463,0.7562166962699822,0.7099590462598094,6,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,768,108,876
+seeeeg-dinov3,SeeEEG / DINOv3,emotion_01,spectral_fusion,succeeded,0.21534792368125702,0.21915584415584416,0.20595986181077405,9,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,768,612,1380
+seeeeg-dinov3,SeeEEG / DINOv3,emotion_02,spectral_fusion,succeeded,0.5368714476946321,0.5370929842228936,0.5286962845067406,7,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,768,1116,1884
+seeeeg-dinov3,SeeEEG / DINOv3,stimulus_01,spectral_fusion,succeeded,0.31219309196837286,0.31080074487895715,0.26583353585887953,9,fp32,2,21450,5370,public_alias_20261118_001-subject80-v2-seed42,42,768,2304,3072
+seeeeg-dinov3,SeeEEG / DINOv3,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+seeeeg-dinov3,SeeEEG / DINOv3,motor_01,spectral_fusion,succeeded,0.36948918436700096,0.3697478991596639,0.3689911588155769,9,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,768,1152,1920
+seeeeg-dinov3,SeeEEG / DINOv3,motor_02,spectral_fusion,succeeded,0.3258855258459422,0.32620320855614976,0.25695124046225143,10,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,768,396,1164
+seeeeg-dinov3,SeeEEG / DINOv3,ssvep_01,spectral_fusion,succeeded,0.04038461538461539,0.04038461538461539,0.03702504661075344,7,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,768,1080,1848
+seeeeg-dinov3,SeeEEG / DINOv3,ssvep_02,spectral_fusion,succeeded,0.07638888888888888,0.0763888888888889,0.07401834854930786,10,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,768,1080,1848
+reve,REVE Base,reliability_01,spectral_fusion,succeeded,0.7245029571690697,0.7244760881246641,0.7217035819942832,3,bf16,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,512,1044,1556
+reve,REVE Base,reliability_02,spectral_fusion,succeeded,0.4680872927204883,0.47733526430123097,0.45216754738135084,10,bf16,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,512,936,1448
+reve,REVE Base,disease_01,spectral_fusion,succeeded,0.6426270681386044,0.6494708994708994,0.6431008221472027,1,bf16,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,512,342,854
+reve,REVE Base,disease_02,spectral_fusion,succeeded,0.7761834709640931,0.8021201413427562,0.7827515893007078,1,bf16,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,512,360,872
+reve,REVE Base,sleep_01,spectral_fusion,succeeded,0.6940461046217179,0.7398014988859631,0.6892810716546205,10,bf16,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,512,72,584
+reve,REVE Base,sleep_02,spectral_fusion,succeeded,0.7371788292161445,0.7759451915757422,0.7390474034505331,8,bf16,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,512,108,620
+reve,REVE Base,emotion_01,spectral_fusion,succeeded,0.20664983164983164,0.2104978354978355,0.19708529853412307,10,bf16,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,512,612,1124
+reve,REVE Base,emotion_02,spectral_fusion,succeeded,0.5462166478225995,0.5458207452165156,0.5419800805502523,4,bf16,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,512,1116,1628
+reve,REVE Base,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+reve,REVE Base,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+reve,REVE Base,motor_01,spectral_fusion,succeeded,0.3658053696339026,0.36669213139801377,0.3637443324939148,5,bf16,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,512,1152,1664
+reve,REVE Base,motor_02,spectral_fusion,succeeded,0.3020055577133007,0.30267379679144385,0.24714800972960527,7,bf16,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,512,396,908
+reve,REVE Base,ssvep_01,spectral_fusion,succeeded,0.04375,0.04375,0.04195313489245388,6,bf16,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,512,1080,1592
+reve,REVE Base,ssvep_02,spectral_fusion,succeeded,0.11875,0.11875,0.11798892604425655,8,bf16,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,512,1080,1592
+erp-fm,ERP-FM,reliability_01,spectral_fusion,succeeded,0.7341764764352248,0.7341483073616335,0.7312046727479025,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,256,1044,1300
+erp-fm,ERP-FM,reliability_02,spectral_fusion,succeeded,0.4563558681382849,0.4651701665459812,0.44176068067453,10,fp32,2,27621,6905,public_alias_20261118_001-subject80-v2-seed42,42,256,936,1192
+erp-fm,ERP-FM,disease_01,spectral_fusion,succeeded,0.6511727729375372,0.6567460317460317,0.6514140393350139,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,256,342,598
+erp-fm,ERP-FM,disease_02,spectral_fusion,succeeded,0.7679288026918225,0.7968197879858657,0.7736747857229784,2,fp32,2,4528,1132,public_alias_20261118_001-subject80-v2-seed42,42,256,360,616
+erp-fm,ERP-FM,sleep_01,spectral_fusion,succeeded,0.6869367316872197,0.7363581122138951,0.6823349990795877,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,256,72,328
+erp-fm,ERP-FM,sleep_02,spectral_fusion,succeeded,0.7178583079027294,0.7624968282161888,0.7219794518928012,10,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,256,108,364
+erp-fm,ERP-FM,emotion_01,spectral_fusion,succeeded,0.2053872053872054,0.2104978354978355,0.19465180340982224,7,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,256,612,868
+erp-fm,ERP-FM,emotion_02,spectral_fusion,succeeded,0.5455998275221409,0.5454850621013763,0.5417829490287417,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,256,1116,1372
+erp-fm,ERP-FM,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+erp-fm,ERP-FM,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+erp-fm,ERP-FM,motor_01,spectral_fusion,succeeded,0.3810521388545535,0.3812070282658518,0.38197804185042317,9,fp32,4,5238,1309,public_alias_20261118_001-subject80-v2-seed42,42,256,1152,1408
+erp-fm,ERP-FM,motor_02,spectral_fusion,succeeded,0.30540931371168667,0.3058823529411765,0.23754930818487122,8,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,256,396,652
+erp-fm,ERP-FM,ssvep_01,spectral_fusion,succeeded,0.04278846153846154,0.04278846153846154,0.039643373102460445,7,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,256,1080,1336
+erp-fm,ERP-FM,ssvep_02,spectral_fusion,succeeded,0.08055555555555556,0.08055555555555556,0.07687647063396075,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,256,1080,1336
+leaf,LEAF,reliability_01,spectral_fusion,succeeded,0.7380715459288603,0.7380440623320795,0.7352847977997334,3,fp32,2,29776,7444,public_alias_20261118_001-subject80-v2-seed42,42,256,1044,1300
+leaf,LEAF,reliability_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+leaf,LEAF,disease_01,spectral_fusion,succeeded,0.6247303970258535,0.628968253968254,0.6244964958902909,1,fp32,2,6048,1512,public_alias_20261118_001-subject80-v2-seed42,42,256,342,598
+leaf,LEAF,disease_02,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+leaf,LEAF,sleep_01,spectral_fusion,succeeded,0.6903204664698979,0.7392343528458578,0.6885824707935418,10,fp32,5,98834,24685,public_alias_20261118_001-subject80-v2-seed42,42,256,72,328
+leaf,LEAF,sleep_02,spectral_fusion,succeeded,0.7051945798444322,0.7564070032986552,0.7077986424595599,8,fp32,5,63134,15764,public_alias_20261118_001-subject80-v2-seed42,42,256,108,364
+leaf,LEAF,emotion_01,spectral_fusion,succeeded,0.24312570145903478,0.24512987012987014,0.2376666028297801,9,fp32,9,7476,1848,public_alias_20261118_001-subject80-v2-seed42,42,256,612,868
+leaf,LEAF,emotion_02,spectral_fusion,succeeded,0.5611264778020862,0.5605908022826451,0.5595185018459473,4,fp32,3,9930,2979,public_alias_20261118_001-subject80-v2-seed42,42,256,1116,1372
+leaf,LEAF,stimulus_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+leaf,LEAF,stimulus_02,spectral_fusion,skipped_excluded,,,,,,,,,,,,,
+leaf,LEAF,motor_01,spectral_fusion,skipped_incompatible,,,,,,,,,,,,,
+leaf,LEAF,motor_02,spectral_fusion,succeeded,0.38210144875430285,0.38288770053475935,0.32476009455149757,7,fp32,4,3271,935,public_alias_20261118_001-subject80-v2-seed42,42,256,396,652
+leaf,LEAF,ssvep_01,spectral_fusion,succeeded,0.04038461538461539,0.04038461538461539,0.037748056854262066,6,fp32,40,8000,2080,public_alias_20261118_001-subject80-v2-seed42,42,256,1080,1336
+leaf,LEAF,ssvep_02,spectral_fusion,succeeded,0.11597222222222221,0.11597222222222223,0.10920642022384075,8,fp32,40,6000,1440,public_alias_20261118_001-subject80-v2-seed42,42,256,1080,1336
