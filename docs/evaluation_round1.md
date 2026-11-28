@@ -1,39 +1,39 @@
 # 第一轮冻结骨干 Benchmark
 
 17 个模型覆盖 13 个任务。221 个组合中，169 个成功、40 个经筛查跳过、12 个训练失败。`stimulus_02` 在逐任务 CSV 中标为未安排。
-本次用 13 个模型的 baseline2 更新榜单。所有模型共同完成的任务为 `disease_01`，榜单按该任务的内部验证 bACC 排序。
+本次用 13 个模型的 baseline2 更新榜单。每个任务内按 bACC 从高到低排名，并列取平均名次。每个模型对成功任务的名次等权取平均，平均 rank 越低越好。
 
-![17 个模型的逐任务平衡准确率、共同任务成绩和覆盖范围](figures/round1/frozen_linear_probe.png)
+![17 个模型的逐任务平衡准确率、平均名次和覆盖范围](figures/round1/frozen_linear_probe.png)
 
-**图 1　冻结 EEG 骨干的内部验证。** a，逐任务 bACC。× 表示筛查跳过，! 表示训练失败。b，星号任务 `disease_01` 的 bACC。c，完成任务数，满覆盖为 13。成绩取固定被试划分、单一随机种子下最佳验证 epoch。
+**图 1　冻结 EEG 骨干的内部验证。** a，逐任务 bACC。× 表示筛查跳过，! 表示训练失败。b，各模型在成功任务上的平均 rank。c，完成任务数，满覆盖为 13。各模型参与排名的任务及任务内参评模型数可能不同。成绩取固定被试划分、单一随机种子下最佳验证 epoch。
 
 [PDF 矢量图](figures/round1/frozen_linear_probe.pdf) · [可编辑 SVG](figures/round1/frozen_linear_probe.svg) · [逐任务源数据](tables/round1_validation_scores.csv) · [模型汇总](tables/round1_model_summary.csv)
 
 ## 结果摘要
 
-- `disease_01` 前三名为 LEAD（74.86%）、DIVER-1（73.35%）、SeeEEG / DINOv3（68.56%）。
+- 平均 rank 前三为 DIVER-1（3.12，8/13 项）、LaBraM Atom-L*（3.88，8/13 项）、CodeBrain（4.00，3/13 项）。
 - 这 13 个模型的新版批次有 122 项成功、37 项跳过、10 项失败。Uni-DMFM Base、LaBraM Atom-L*、DIVER-1、ERP-FM、EEGPT 的 `sleep_01` 和 `sleep_02` 均记录 `exit -9`。
 - 新旧读出均有成绩的 122 个模型与任务组合中，92 项提升，29 项下降，1 项持平，等权均值变化 +4.06 个百分点。
 
-| 排名 | 模型 | disease_01 bACC | 已完成任务 | 读出 | 特征精度 |
+| 排名 | 模型 | 平均 rank | 已完成任务 | 读出 | 特征精度 |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | LEAD | 74.86% | 10/13 | baseline2 | FP32 |
-| 2 | DIVER-1 | 73.35% | 8/13 | baseline2 | FP32 |
-| 3 | SeeEEG / DINOv3 | 68.56% | 13/13 | baseline2 | FP32 |
-| 4 | NeuroLM | 67.93% | 12/13 | baseline | FP32 |
-| 5 | CodeBrain | 67.84% | 3/13 | baseline2 | FP32 |
-| 6 | CBraMod | 66.16% | 11/13 | baseline2 | FP32 |
-| 7 | BrainCodes | 65.97% | 10/13 | baseline2 | FP32 |
-| 8 | BrainOmni | 65.75% | 12/13 | baseline | FP32 |
-| 9 | LaBraM Base | 65.63% | 12/13 | baseline2 | FP32 |
-| 10 | EEGPT | 65.29% | 8/13 | baseline2 | FP32 |
-| 11 | ERP-FM | 63.35% | 8/13 | baseline2 | FP32 |
-| 12 | ST-EEGFormer Small | 62.76% | 12/13 | baseline2 | FP32 |
-| 13 | LEAF | 61.47% | 9/13 | baseline2 | FP32 |
-| 14 | LaBraM Atom-L* | 60.84% | 8/13 | baseline2 | FP32 |
-| 15 | LUNA Base | 60.74% | 12/13 | baseline2 | FP32 |
-| 16 | Uni-DMFM Base | 60.61% | 9/13 | baseline2 | FP32 |
-| 17 | REVE Base | 55.05% | 12/13 | baseline | BF16 |
+| 1 | DIVER-1 | 3.12 | 8/13 | baseline2 | FP32 |
+| 2 | LaBraM Atom-L* | 3.88 | 8/13 | baseline2 | FP32 |
+| 3 | CodeBrain | 4.00 | 3/13 | baseline2 | FP32 |
+| 4 | Uni-DMFM Base | 4.83 | 9/13 | baseline2 | FP32 |
+| 5 | CBraMod | 5.09 | 11/13 | baseline2 | FP32 |
+| 6 | BrainCodes | 5.10 | 10/13 | baseline2 | FP32 |
+| 7 | LEAD | 5.40 | 10/13 | baseline2 | FP32 |
+| 8 | BrainOmni | 6.83 | 12/13 | baseline | FP32 |
+| 9 | ERP-FM | 7.75 | 8/13 | baseline2 | FP32 |
+| 10 | NeuroLM | 7.83 | 12/13 | baseline | FP32 |
+| 11 | EEGPT | 8.75 | 8/13 | baseline2 | FP32 |
+| 12 | LUNA Base | 9.04 | 12/13 | baseline2 | FP32 |
+| 13 | SeeEEG / DINOv3 | 9.27 | 13/13 | baseline2 | FP32 |
+| 14 | LEAF | 9.89 | 9/13 | baseline2 | FP32 |
+| 15 | REVE Base | 10.29 | 12/13 | baseline | BF16 |
+| 16 | LaBraM Base | 10.88 | 12/13 | baseline2 | FP32 |
+| 17 | ST-EEGFormer Small | 11.12 | 12/13 | baseline2 | FP32 |
 
 ## 评测与核对口径
 
