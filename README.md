@@ -12,7 +12,7 @@
 
 - **E00**　数据概览、独立代码发布、双卡批次调度和成绩汇总入口已就绪。
 - **E01**　统一 DataLoader、被试级划分、Linear Probe 和 Checkpoint 评测已实现。第一轮 TI-ONE 冻结骨干基线已完成汇总。
-- **成绩**　内部验证已覆盖 17 个模型、192 项冻结骨干基线和 194 项频谱融合结果。[冻结骨干基线](docs/evaluation_round1.md) · [频谱单支与融合](docs/evaluation_spectral_fusion.md) · [实验记录](experiments/registry.csv)
+- **成绩**　内部验证已覆盖 17 个模型、169 项冻结骨干基线和 194 项频谱融合结果。[冻结骨干基线](docs/evaluation_round1.md) · [频谱单支与融合](docs/evaluation_spectral_fusion.md) · [实验记录](experiments/registry.csv)
 
 ## 三人分工
 
