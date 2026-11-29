@@ -1,18 +1,16 @@
-model,model_display,precision,completed_tasks,skipped_tasks,not_scheduled_tasks,completed_task_mean_bacc,failed_tasks,readout,mean_task_rank,overall_rank
-diver-1,DIVER-1,fp32,8,3,1,0.5231232986731342,2,baseline2,3.125,1
-labram-atom-l,LaBraM Atom-L*,fp32,8,3,1,0.4900329926162008,2,baseline2,3.875,2
-codebrain,CodeBrain,fp32,3,10,1,0.6810236662188373,0,baseline2,4.0,3
-uni-dmfm,Uni-DMFM Base,fp32,9,2,1,0.46042336820734103,2,baseline2,4.833333333333333,4
-cbramod,CBraMod,fp32,11,0,1,0.4881730368467199,2,baseline2,5.090909090909091,5
-braincodes,BrainCodes,fp32,10,3,1,0.5063937826837458,0,baseline2,5.1,6
-lead,LEAD,fp32,10,3,1,0.49461656459994136,0,baseline2,5.4,7
-brainomni,BrainOmni,fp32,12,1,1,0.44863745735111416,0,baseline,6.833333333333333,8
-erp-fm,ERP-FM,fp32,8,3,1,0.44126164189817385,2,baseline2,7.75,9
-neurolm,NeuroLM,fp32,12,1,1,0.4378702082509369,0,baseline,7.833333333333333,10
-eegpt,EEGPT,fp32,8,3,1,0.36881856715325906,2,baseline2,8.75,11
-luna,LUNA Base,fp32,12,1,1,0.45586162855271456,0,baseline2,9.041666666666666,12
-seeeeg-dinov3,SeeEEG / DINOv3,fp32,13,0,1,0.40950613843582956,0,baseline2,9.26923076923077,13
-leaf,LEAF,fp32,9,4,1,0.4137194822146983,0,baseline2,9.88888888888889,14
-reve,REVE Base,bf16,12,1,1,0.4135243231011521,0,baseline,10.291666666666666,15
-labram,LaBraM Base,fp32,12,1,1,0.4191829058934187,0,baseline2,10.875,16
-st-eegformer,ST-EEGFormer Small,fp32,12,1,1,0.4189965311306801,0,baseline2,11.125,17
+model,model_display,precision,readout,completed_tasks,mean_bacc,bacc_rank,mean_task_rank,rank_order
+diver-1,DIVER-1,fp32,baseline2,14,0.5085929367917051,1,4.142857142857143,2
+labram-atom-l,LaBraM Atom-L*,fp32,baseline2,14,0.5025880221907685,2,3.7857142857142856,1
+uni-dmfm,Uni-DMFM Base,fp32,baseline2,14,0.48816160959219496,3,4.464285714285714,3
+cbramod,CBraMod,fp32,baseline2,14,0.4564905782858774,4,6.071428571428571,4
+braincodes,BrainCodes,fp32,baseline2,14,0.45589160790268596,5,6.357142857142857,5
+luna,LUNA Base,fp32,baseline2,14,0.4499109434301857,6,8.892857142857142,10
+lead,LEAD,fp32,baseline2,14,0.44281680473149193,7,6.857142857142857,6
+brainomni,BrainOmni,fp32,baseline,14,0.4409847414605021,8,8.5,8
+erp-fm,ERP-FM,fp32,baseline2,14,0.43818971618873714,9,8.285714285714286,7
+eegpt,EEGPT,fp32,baseline2,14,0.43705594995471025,10,8.785714285714286,9
+neurolm,NeuroLM,fp32,baseline,14,0.4320290836067902,11,9.214285714285714,11
+st-eegformer,ST-EEGFormer Small,fp32,baseline2,14,0.414999243310073,12,11.464285714285714,14
+reve,REVE Base,bf16,baseline,14,0.41152402748956607,13,10.321428571428571,12
+labram,LaBraM Base,fp32,baseline2,14,0.40883646584372624,14,11.678571428571429,15
+seeeeg-dinov3,SeeEEG / DINOv3,fp32,baseline2,14,0.39811661095795003,15,11.178571428571429,13
