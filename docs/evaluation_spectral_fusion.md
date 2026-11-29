@@ -10,7 +10,7 @@
 
 ![频谱单支和 15 个全覆盖骨干融合模型的逐任务 bACC、平均 bACC 排名与平均 rank 排名](figures/spectral/spectral_scores.png)
 
-**图 1　频谱单支与骨干融合的绝对成绩（14/14 满覆盖）。** a，逐任务 `bACC`（%），首行为 `Spectral only` 单支基线，其下 15 个融合模型按 14 任务等权平均 `bACC` 降序排列。b，全部 14 个任务的融合等权平均 `bACC` 与对应名次（虚线为 `Spectral only` 均值 `43.01%`）。c，融合后全部 14 个任务的逐任务平均 `rank`（1–15，越低越好）与对应名次。实验采用 `subject80-v2-seed42` 划分与单一随机种子（`seed=42`）。
+**图 1　频谱单支与骨干融合的绝对成绩（14/14 满覆盖）。** a，逐任务 `bACC`（%），首行为 `Spectral only` 单支基线，其下 15 个融合模型按 14 任务等权平均 `bACC` 降序排列，红框加粗标出各任务最高分融合模型。b，全部 14 个任务的融合等权平均 `bACC` 与对应名次（虚线为 `Spectral only` 均值 `43.01%`）。c，融合后全部 14 个任务的逐任务平均 `rank`（1–15，越低越好）与对应名次。实验采用 `subject80-v2-seed42` 划分与单一随机种子（`seed=42`）。
 
 [PDF](figures/spectral/spectral_scores.pdf) · [可编辑 SVG](figures/spectral/spectral_scores.svg) · [频谱单支与融合成绩](tables/spectral_validation_scores.csv)
 

@@ -8,7 +8,7 @@
 
 ![15 个全覆盖模型的逐任务平衡准确率、平均 bACC 排名与平均 rank 排名](figures/round1/frozen_linear_probe.png)
 
-**图 1　冻结 EEG 骨干的内部验证（15 模型 × 14 任务 = 210 组全覆盖）。** a，逐任务验证 `bACC`（%）。b，全部 14 个任务的等权平均 `bACC` 与对应名次。c，全部 14 个任务的逐任务平均 `rank`（1–15，越低越好）与对应名次。成绩取固定被试划分 `subject80-v2-seed42`、单一随机种子（`seed=42`）下最佳验证 epoch。
+**图 1　冻结 EEG 骨干的内部验证（15 模型 × 14 任务 = 210 组全覆盖）。** a，逐任务验证 `bACC`（%），红框加粗标出每个任务表现最好的模型。b，全部 14 个任务的等权平均 `bACC` 与对应名次。c，全部 14 个任务的逐任务平均 `rank`（1–15，越低越好）与对应名次。成绩取固定被试划分 `subject80-v2-seed42`、单一随机种子（`seed=42`）下最佳验证 epoch。
 
 [PDF 矢量图](figures/round1/frozen_linear_probe.pdf) · [可编辑 SVG](figures/round1/frozen_linear_probe.svg) · [逐任务源数据](tables/round1_validation_scores.csv) · [模型汇总](tables/round1_model_summary.csv)
 
