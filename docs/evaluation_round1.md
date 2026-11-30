@@ -14,28 +14,28 @@
 
 ## 结果摘要（双排名总表）
 
-- **总覆盖**：15 个模型 × 14 个任务共 210 项全部成功（`succeeded`），14 任务全局等权 `bACC` 均值为 **44.57%**。
-- **平均 bACC 前三**：`DIVER-1`（**50.86%**，平均 rank 4.14 第 2）、`LaBraM Atom-L*`（**50.26%**，平均 rank 3.79 第 1）、`Uni-DMFM Base`（**48.82%**，平均 rank 4.46 第 3）。
-- **平均 rank 前三**：`LaBraM Atom-L*`（**3.79**）、`DIVER-1`（**4.14**）、`Uni-DMFM Base`（**4.46**）。
-- 两套排名体系下前三名完全锁定 `LaBraM Atom-L*`、`DIVER-1`、`Uni-DMFM Base`；第 4–5 名同样一致为 `CBraMod` 和 `BrainCodes`；`LUNA Base` 在部分二分类与睡眠任务绝对分较高（平均 bACC 44.99% 第 6），但多任务位次波动略大（平均 rank 8.89 第 10）。
+- **总覆盖**：15 个模型 × 14 个任务共 210 项全部成功（`succeeded`），14 任务全局等权 `bACC` 均值为 **45.80%**。
+- **平均 bACC 前三**：`EEGPT`（**51.63%**，平均 rank 5.25 第 5）、`CBraMod`（**51.11%**，平均 rank 4.75 第 2）、`DIVER-1`（**50.86%**，平均 rank 4.57 第 1）。
+- **平均 rank 前三**：`DIVER-1`（**4.57**）、`CBraMod`（**4.75**）、`LaBraM Atom-L*`（**4.79**）。
+- 完成输入量纲与归一化对齐复核并全量重跑后，`EEGPT`（43.71% → **51.63%**，+7.92 pp）与 `CBraMod`（45.65% → **51.11%**，+5.46 pp）跃升至全榜前二；`REVE Base`（41.15% → **43.85%**，+2.69 pp）与 `ST-EEGFormer Small`（41.50% → **43.79%**，+2.29 pp）同样获得稳定提升。
 
 | 平均 bACC 排名 | 平均 rank 排名 | 模型 | 14 任务平均 bACC | 14 任务平均 rank | 覆盖任务 | 读出 | 特征精度 |
 | ---: | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 1 | 2 | DIVER-1 | 50.86% | 4.14 | 14/14 | baseline2 | FP32 |
-| 2 | 1 | LaBraM Atom-L* | 50.26% | 3.79 | 14/14 | baseline2 | FP32 |
-| 3 | 3 | Uni-DMFM Base | 48.82% | 4.46 | 14/14 | baseline2 | FP32 |
-| 4 | 4 | CBraMod | 45.65% | 6.07 | 14/14 | baseline2 | FP32 |
-| 5 | 5 | BrainCodes | 45.59% | 6.36 | 14/14 | baseline2 | FP32 |
-| 6 | 10 | LUNA Base | 44.99% | 8.89 | 14/14 | baseline2 | FP32 |
-| 7 | 6 | LEAD | 44.28% | 6.86 | 14/14 | baseline2 | FP32 |
-| 8 | 8 | BrainOmni | 44.10% | 8.50 | 14/14 | baseline* | FP32 |
-| 9 | 7 | ERP-FM | 43.82% | 8.29 | 14/14 | baseline2 | FP32 |
-| 10 | 9 | EEGPT | 43.71% | 8.79 | 14/14 | baseline2 | FP32 |
-| 11 | 11 | NeuroLM | 43.20% | 9.21 | 14/14 | baseline* | FP32 |
-| 12 | 14 | ST-EEGFormer Small | 41.50% | 11.46 | 14/14 | baseline2 | FP32 |
-| 13 | 12 | REVE Base | 41.15% | 10.32 | 14/14 | baseline* | BF16 |
-| 14 | 15 | LaBraM Base | 40.88% | 11.68 | 14/14 | baseline2 | FP32 |
-| 15 | 13 | SeeEEG / DINOv3 | 39.81% | 11.18 | 14/14 | baseline2 | FP32 |
+| 1 | 5 | EEGPT | 51.63% | 5.25 | 14/14 | baseline2 | FP32 |
+| 2 | 2 | CBraMod | 51.11% | 4.75 | 14/14 | baseline2 | FP32 |
+| 3 | 1 | DIVER-1 | 50.86% | 4.57 | 14/14 | baseline2 | FP32 |
+| 4 | 3 | LaBraM Atom-L* | 50.26% | 4.79 | 14/14 | baseline2 | FP32 |
+| 5 | 4 | Uni-DMFM Base | 48.82% | 5.07 | 14/14 | baseline2 | FP32 |
+| 6 | 6 | BrainCodes | 45.59% | 6.79 | 14/14 | baseline2 | FP32 |
+| 7 | 12 | LUNA Base | 44.99% | 9.93 | 14/14 | baseline2 | FP32 |
+| 8 | 7 | LEAD | 44.28% | 7.57 | 14/14 | baseline2 | FP32 |
+| 9 | 11 | BrainOmni | 44.10% | 9.50 | 14/14 | baseline* | FP32 |
+| 10 | 8 | REVE Base | 43.85% | 9.14 | 14/14 | baseline* | BF16 |
+| 11 | 9 | ERP-FM | 43.82% | 9.36 | 14/14 | baseline2 | FP32 |
+| 12 | 9 | ST-EEGFormer Small | 43.79% | 9.36 | 14/14 | baseline2 | FP32 |
+| 13 | 13 | NeuroLM | 43.20% | 10.00 | 14/14 | baseline* | FP32 |
+| 14 | 15 | LaBraM Base | 40.88% | 12.07 | 14/14 | baseline2 | FP32 |
+| 15 | 14 | SeeEEG / DINOv3 | 39.81% | 11.86 | 14/14 | baseline2 | FP32 |
 
 <small>*注：`BrainOmni`、`NeuroLM` 与 `REVE Base` 的 `baseline` 与 `baseline2` 读出定义等价；`stimulus_01` 与 `stimulus_02` 批次均按统一规则经 `baseline2`（配对电极帽映射：`stimulus_01=biosemi128`，`stimulus_02=GSN-HydroCel-128`，必要时启用最近邻电极适配）跑出全量成绩。*</small>
 
@@ -43,6 +43,7 @@
 
 - 全部 14 个任务统一使用公开训练集 `subject80-v2-seed42` 被试级划分与一致标签映射，无跨划分泄漏。
 - 固定预训练骨干，仅训练线性头：10 epoch、AdamW、lr `0.001`、weight decay `0.0001`、head batch size `256`、`seed=42`。
+- 针对全部 15 个模型的冻结输入预处理审计与排查：已对齐 `EEGPT`（`µV → mV`，`×0.001`）、`CBraMod`（`µV / 100`，`×0.01`）、`ST-EEGFormer Small`（`×0.01`）和 `REVE Base`（逐通道 `z-score + clip(-15, 15)`）并对这 4 个模型重跑全部 14 个任务；其余 11 个模型保持各自原生最优输入口径不变。
 - 通过磁盘映射（memmap）与分块标准化完成高维展开特征训练，解决了此前 `sleep_01`、`sleep_02`、`emotion_02` 等大特征矩阵的 64 GiB 内存上限触发问题，实现 15 模型 × 14 任务全格跑通。
 - 分数来自内部验证，最佳 epoch 在同一验证集上选择；正式隐藏测试由组委会统一评测。
 
