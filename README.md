@@ -15,6 +15,7 @@
 - **成绩**　内部验证已覆盖 15 个全覆盖模型 × 14 个任务共 210 项冻结骨干基线、14 项频谱单支与 210 项频谱融合全部结果（已移除低覆盖的 CodeBrain 与 LEAF）。[冻结骨干基线](docs/evaluation_round1.md) · [频谱单支与融合](docs/evaluation_spectral_fusion.md) · [实验记录](experiments/registry.csv)
 - **CBraMod P0**　14 个任务的四种适配方法与 `baseline2` 成绩见 [CBraMod 五方法对比](docs/evaluation_cbramod_p0.md)。
 - **全量微调**　五个骨干在 14 个任务上的全量微调、CBraMod 冻结适配和各自基线见 [五骨干对比](docs/evaluation_full_finetuning.md)。
+- **LaBraM 随机分类头**　固定已微调骨干，比较 5/10 个随机初始化 MLP 头、三种投票和共同错判。[随机种子与投票分析](docs/evaluation_labram_head_seeds.md)
 
 ## 三人分工
 
