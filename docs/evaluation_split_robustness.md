@@ -1,5 +1,7 @@
 # 被试划分稳健性评估
 
+后续已将五个任务的 Split43 比较扩展到五个骨干。[五骨干划分稳健性报告](evaluation_split_robustness_extended.md)
+
 本批次完成 **Split43 的 10 组全量微调和 `stimulus_02` 的 3 个 LOSO 折**。LaBraM Atom-L\* 在 Split43 的五个任务上均领先 EEGPT，等权平均 bACC 为 **71.83% 对 60.90%**。两个模型在换划分后都在 `stimulus_01` 大幅掉分。单独做的 `stimulus_02` 三折 LOSO 合并 bACC 为 **25.26%**，接近四分类的 25% 机会水平。
 
 ## Split42 与 Split43
