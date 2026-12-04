@@ -18,6 +18,7 @@
 - **LaBraM 随机分类头**　固定已微调骨干，比较 5/10 个随机初始化 MLP 头、三种投票和共同错判。[随机种子与投票分析](docs/evaluation_labram_head_seeds.md)
 - **被试划分稳健性**　LaBraM Atom-L* 和 EEGPT 的五任务 Split43 对比，以及 `stimulus_02` 三折留一被试验证。[划分稳健性评估](docs/evaluation_split_robustness.md)
 - **扩展微调**　15 组 Split43 扩展与 20 组新骨干 Split42 微调。[五骨干划分稳健性](docs/evaluation_split_robustness_extended.md) · [九骨干筛选](docs/evaluation_new_backbone_screening.md)
+- **LaBraM P1**　两任务八组跨被试微调实验及历史对照，包含方法排名、逐层权重变化和 SupCon 配对诊断。[跨被试泛化与微调对比](docs/evaluation_p1_generalization.md)
 
 ## 三人分工
 
