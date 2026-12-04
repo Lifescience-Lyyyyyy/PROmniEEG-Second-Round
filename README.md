@@ -16,6 +16,7 @@
 - **CBraMod P0**　14 个任务的四种适配方法与 `baseline2` 成绩见 [CBraMod 五方法对比](docs/evaluation_cbramod_p0.md)。
 - **全量微调**　五个骨干在 14 个任务上的全量微调、CBraMod 冻结适配和各自基线见 [五骨干对比](docs/evaluation_full_finetuning.md)。
 - **LaBraM 随机分类头**　固定已微调骨干，比较 5/10 个随机初始化 MLP 头、三种投票和共同错判。[随机种子与投票分析](docs/evaluation_labram_head_seeds.md)
+- **被试划分稳健性**　LaBraM Atom-L* 和 EEGPT 的五任务 Split43 对比，以及 `stimulus_02` 三折留一被试验证。[划分稳健性评估](docs/evaluation_split_robustness.md)
 
 ## 三人分工
 
