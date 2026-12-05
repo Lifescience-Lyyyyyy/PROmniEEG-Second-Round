@@ -1,0 +1,11 @@
+dataset,method,split,windows,both_correct,both_wrong,wrong_to_correct,correct_to_wrong,subjects_improved,subject_count
+motor_02,aug_spatial,42,935,423,290,115,107,1,2
+motor_02,aug_spatial,43,1073,481,340,122,130,1,2
+disease_02,aug_signal,42,1132,854,195,46,37,1,11
+disease_02,aug_signal,43,1131,963,149,6,13,1,11
+emotion_01,aug_spatial,42,1848,1381,271,115,81,16,22
+emotion_01,aug_spatial,43,1848,1353,273,116,106,9,22
+ssvep_02,aug_spatial,42,1440,1203,121,74,42,3,6
+ssvep_02,aug_spatial,43,1440,1115,144,98,83,4,6
+stimulus_01,aug_signal,42,5370,3827,942,243,358,1,6
+stimulus_01,aug_signal,43,5370,1314,1747,940,1369,3,6
