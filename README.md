@@ -21,6 +21,7 @@
 - **LaBraM P1**　两任务八组跨被试微调实验及历史对照，包含方法排名、逐层权重变化和 SupCon 配对诊断。[跨被试泛化与微调对比](docs/evaluation_p1_generalization.md)
 - **LaBraM P2**　五任务三种 EEG 数据增强，含 Split42 选优、Split43 固定轮次确认和 checkpoint 配对分析。[脑电数据增强评估](docs/evaluation_p2_augmentation.md)
 - **LaBraM P3**　五任务四种特征空间增强，与原始 Full FT 及 P2 对比。[特征空间增强评估](docs/evaluation_p3_feature_augmentation.md)
+- **LaBraM P4**　五任务的 checkpoint 插值、Model Soup、独立划分确认与冻结骨干对照。[权重融合评估](docs/evaluation_p4_model_soup.md)
 
 ## 三人分工
 

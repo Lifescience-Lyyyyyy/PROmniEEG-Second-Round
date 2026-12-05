@@ -1,0 +1,3 @@
+dataset,status,triggers,selected
+motor_02,succeeded,"['unverified or different classification-head initialization', 'observed interpolation CE barrier of at least 0.05']",uniform_shared
+stimulus_01,succeeded,"['unverified or different classification-head initialization', 'observed interpolation CE barrier of at least 0.05', 'no gain over best individual with pairwise disagreement of at least 10%']",

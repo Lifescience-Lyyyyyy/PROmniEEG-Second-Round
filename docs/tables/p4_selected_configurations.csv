@@ -1,0 +1,6 @@
+dataset,split42_bacc,split43_bacc,split43_delta_original_pp,members,locked_algorithms
+motor_02,0.5976914523023464,0.5838521594497299,1.3540664124732316,"[{'method': 'aug_spatial', 'coefficient': 0.5, 'fraction': '1/2'}, {'method': 'manifold_mixup_middle', 'coefficient': 0.5, 'fraction': '1/2'}]","['top_2', 'greedy']"
+disease_02,0.7725645074682824,0.8907924515163121,-0.5320149019880871,"[{'method': 'aug_signal', 'coefficient': 1.0, 'fraction': '1'}]",['greedy']
+emotion_01,0.8094837261503929,0.7922278338945006,-0.042087542087543284,"[{'method': 'aug_spatial', 'coefficient': 1.0, 'fraction': '1'}]",['greedy']
+ssvep_02,0.8958333333333333,0.8659722222222224,3.402777777777788,"[{'method': 'aug_spatial', 'coefficient': 0.5, 'fraction': '1/2'}, {'method': 'original_full_ft', 'coefficient': 0.5, 'fraction': '1/2'}]",['pairwise']
+stimulus_01,0.7803870162297128,0.5254640033291719,2.516853932584273,"[{'method': 'layerwise_lr_decay', 'coefficient': 0.25, 'fraction': '1/4'}, {'method': 'original_full_ft', 'coefficient': 0.75, 'fraction': '3/4'}]",['pairwise']
