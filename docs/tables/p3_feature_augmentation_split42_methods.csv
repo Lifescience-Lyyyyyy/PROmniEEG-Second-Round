@@ -1,0 +1,6 @@
+method,tasks_completed,mean_bacc,tasks_ranked,mean_rank,wins_vs_original,ties_vs_original,losses_vs_original
+original_full_ft,5,0.7518895897150065,5,2.6,0,5,0
+manifold_mixup_final,5,0.7181567238739391,5,4.4,1,0,4
+manifold_mixup_middle,5,0.7327493155327018,5,2.6,3,0,2
+mixstyle_early,5,0.7511530112628543,5,2.2,3,0,2
+mixstyle_middle,5,0.728479507832504,5,3.2,1,0,4
