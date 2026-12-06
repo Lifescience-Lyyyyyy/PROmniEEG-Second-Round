@@ -22,6 +22,7 @@
 - **LaBraM P2**　五任务三种 EEG 数据增强，含 Split42 选优、Split43 固定轮次确认和 checkpoint 配对分析。[脑电数据增强评估](docs/evaluation_p2_augmentation.md)
 - **LaBraM P3**　五任务四种特征空间增强，与原始 Full FT 及 P2 对比。[特征空间增强评估](docs/evaluation_p3_feature_augmentation.md)
 - **LaBraM P4**　五任务的 checkpoint 插值、Model Soup、独立划分确认与冻结骨干对照。[权重融合评估](docs/evaluation_p4_model_soup.md)
+- **SSVEP P7**　五种方法在 `ssvep_01` 两个被试隔离验证折上的成绩及相对 LaBraM 的配对差值。[SSVEP 专项基准](docs/evaluation_p7_ssvep_specialist_benchmark.md)
 
 ## 三人分工
 
