@@ -1,0 +1,10 @@
+experiment_id,previous_status,final_status,resumed_or_restarted,final_bacc,matched_baseline_bacc,delta_pp,checkpoint_inference_smoke,promotion_status,promotion_reason,resume_epoch,resume_optimizer_step,optimizer_restored,scheduler_restored,selection_source
+w2-stimulus_02-fold2-coreset50_epochs,budget_stopped,completed,restarted,0.24919132736039942,,,passed,,,,,,,verified cached indices
+w2-stimulus_02-fold3-coreset50_epochs,budget_stopped,completed,resumed,0.25346493419995586,,,passed,,,10,7320,True,True,verified cached indices
+w2-motor_01-s42-tempered,budget_stopped,completed,new,0.6774024670107444,0.7103458093316003,-3.294334232085594,passed,,,,,,,
+w2-disease_01-s42-tempered,budget_stopped,completed,new,0.7354769134716349,0.7482440332604932,-1.276711978885825,passed,,,,,,,
+w2-reliability_02-s42-tempered_balanced,budget_stopped,completed,new,0.5662533423634679,0.5651021095297911,0.11512328336767963,passed,,,,,,,
+w3-reliability_02-s43-confirmation,skipped,skipped,not_started,,,,,not_eligible,no eligible Split42 candidate reached the confirmation gate,,,,,
+w3-motor_01-s43-confirmation,skipped,skipped,not_started,,,,,not_eligible,no eligible Split42 candidate reached the confirmation gate,,,,,
+w3-disease_01-s43-confirmation,skipped,skipped,not_started,,,,,not_eligible,no eligible Split42 candidate reached the confirmation gate,,,,,
+w3-disease_02-s42-mixstyle_tempered,skipped,skipped,not_started,,,,,not_eligible,tempered-sampling evidence is insufficient for a disease_02 extension,,,,,

@@ -1,0 +1,52 @@
+experiment_id,task,wave,method,fold,status,result_provenance,reason
+w1-stimulus_01-s42-amplitude,stimulus_01,1,amplitude,s42,completed,parent,
+w1-stimulus_01-s43-amplitude,stimulus_01,1,amplitude,s43,completed,parent,
+w1-emotion_01-s42-amplitude,emotion_01,1,amplitude,s42,completed,parent,
+w1-emotion_01-s43-amplitude,emotion_01,1,amplitude,s43,completed,parent,
+w1-stimulus_01-s42-mapping,stimulus_01,1,mapping,s42,completed,parent,
+w1-stimulus_01-s43-mapping,stimulus_01,1,mapping,s43,completed,parent,
+w1-stimulus_02-fold1-mapping,stimulus_02,1,mapping,fold1,completed,parent,
+w1-stimulus_02-fold2-mapping,stimulus_02,1,mapping,fold2,completed,parent,
+w1-stimulus_02-fold3-mapping,stimulus_02,1,mapping,fold3,completed,parent,
+w1-stimulus_01-s42-permutation,stimulus_01,1,permutation,s42,completed,parent,
+w1-stimulus_01-s43-permutation,stimulus_01,1,permutation,s43,completed,parent,
+w1-stimulus_02-all-duplicates,stimulus_02,1,duplicates,all,completed,parent,
+w1-ssvep_01-s42-ssvep,ssvep_01,1,ssvep,s42,completed,parent,
+w2-stimulus_01-s42-map0_r1,stimulus_01,2,map0_r1,s42,completed,parent,
+w2-reliability_02-s42-tempered,reliability_02,2,tempered,s42,completed,parent,
+w2-emotion_01-s42-spatial_r0,emotion_01,2,spatial_r0,s42,completed,parent,
+w2-emotion_01-s42-spatial_r1,emotion_01,2,spatial_r1,s42,completed,parent,
+w2-stimulus_01-s42-map_candidate,stimulus_01,2,map_candidate,s42,skipped,parent,native frozen mapping comparison did not pass the one-candidate gate
+w2-stimulus_02-fold1-full100,stimulus_02,2,full100,fold1,completed,parent,
+w2-stimulus_02-fold2-full100,stimulus_02,2,full100,fold2,completed,parent,
+w2-stimulus_02-fold3-full100,stimulus_02,2,full100,fold3,completed,parent,
+w2-stimulus_02-fold1-duplicate_weighted,stimulus_02,2,duplicate_weighted,fold1,completed,parent,
+w2-stimulus_02-fold2-duplicate_weighted,stimulus_02,2,duplicate_weighted,fold2,completed,parent,
+w2-stimulus_02-fold3-duplicate_weighted,stimulus_02,2,duplicate_weighted,fold3,completed,parent,
+w2-stimulus_02-fold1-random50_steps,stimulus_02,2,random50_steps,fold1,completed,parent,
+w2-stimulus_02-fold2-random50_steps,stimulus_02,2,random50_steps,fold2,completed,parent,
+w2-stimulus_02-fold3-random50_steps,stimulus_02,2,random50_steps,fold3,completed,parent,
+w2-stimulus_02-fold1-coreset50_steps,stimulus_02,2,coreset50_steps,fold1,completed,parent,
+w2-stimulus_02-fold2-coreset50_steps,stimulus_02,2,coreset50_steps,fold2,completed,parent,
+w2-stimulus_02-fold3-coreset50_steps,stimulus_02,2,coreset50_steps,fold3,completed,parent,
+w2-stimulus_02-fold1-random50_epochs,stimulus_02,2,random50_epochs,fold1,completed,parent,
+w2-stimulus_02-fold2-random50_epochs,stimulus_02,2,random50_epochs,fold2,completed,parent,
+w2-stimulus_02-fold3-random50_epochs,stimulus_02,2,random50_epochs,fold3,completed,parent,
+w2-stimulus_02-fold1-coreset50_epochs,stimulus_02,2,coreset50_epochs,fold1,completed,parent,
+w2-stimulus_02-fold2-coreset50_epochs,stimulus_02,2,coreset50_epochs,fold2,completed,completion,
+w2-stimulus_02-fold3-coreset50_epochs,stimulus_02,2,coreset50_epochs,fold3,completed,completion,
+w2-motor_01-s42-tempered,motor_01,2,tempered,s42,completed,completion,
+w2-disease_01-s42-tempered,disease_01,2,tempered,s42,completed,completion,
+w2-ssvep_01-s42-ssvep_fusion,ssvep_01,2,ssvep_fusion,s42,skipped,parent,signal-only bACC did not meet the fixed fusion threshold
+w2-stimulus_01-s42-map0_r2,stimulus_01,2,map0_r2,s42,skipped,parent,post-R1 subject scale variation did not meet the fixed threshold
+w2-reliability_02-s42-tempered_balanced,reliability_02,2,tempered_balanced,s42,completed,completion,
+w2-stimulus_02-fold1-map_candidate,stimulus_02,2,map_candidate,fold1,skipped,parent,three-fold pooled mapping evidence did not meet the gain and consistency gate
+w2-stimulus_02-fold2-map_candidate,stimulus_02,2,map_candidate,fold2,skipped,parent,three-fold pooled mapping evidence did not meet the gain and consistency gate
+w2-stimulus_02-fold3-map_candidate,stimulus_02,2,map_candidate,fold3,skipped,parent,three-fold pooled mapping evidence did not meet the gain and consistency gate
+w3-stimulus_01-s43-confirmation,stimulus_01,3,confirmation,s43,skipped,parent,no eligible Split42 candidate reached the confirmation gate
+w3-emotion_01-s43-confirmation,emotion_01,3,confirmation,s43,skipped,parent,no eligible Split42 candidate reached the confirmation gate
+w3-ssvep_01-s43-confirmation,ssvep_01,3,confirmation,s43,skipped,parent,no eligible Split42 candidate reached the confirmation gate
+w3-reliability_02-s43-confirmation,reliability_02,3,confirmation,s43,skipped,completion,no eligible Split42 candidate reached the confirmation gate
+w3-motor_01-s43-confirmation,motor_01,3,confirmation,s43,skipped,completion,no eligible Split42 candidate reached the confirmation gate
+w3-disease_01-s43-confirmation,disease_01,3,confirmation,s43,skipped,completion,no eligible Split42 candidate reached the confirmation gate
+w3-disease_02-s42-mixstyle_tempered,disease_02,3,mixstyle_tempered,s42,skipped,completion,tempered-sampling evidence is insufficient for a disease_02 extension
