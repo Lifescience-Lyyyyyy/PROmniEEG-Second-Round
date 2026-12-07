@@ -1,0 +1,35 @@
+method,method_name,stage,shape
+M01,Log-bandpower + Shrinkage LDA,feature_input,classical_spectral
+M02,CSP + Shrinkage LDA,feature_input,classical_spatial
+M03,FBCSP + Linear SVM,feature_input,classical_filterbank_csp
+M04,Riemannian MDM,feature_input,classical_riemannian
+M05,Tangent Space + Logistic Regression,feature_input,classical_riemannian
+M06,Filter Bank Tangent Space + Logistic Regression,feature_input,classical_riemannian
+M07,EEGNet,input,"[2, 22, 800]"
+M07,EEGNet,block1_temporal,"[2, 16, 22, 801]"
+M07,EEGNet,block1_spatial_pool,"[2, 32, 1, 200]"
+M07,EEGNet,block2_separable_pool,"[2, 32, 1, 25]"
+M07,EEGNet,flattened,"[2, 800]"
+M07,EEGNet,logits,"[2, 4]"
+M08,FBCNet,input_fb,"[2, 9, 22, 800]"
+M08,FBCNet,scb_spatial,"[2, 288, 1, 800]"
+M08,FBCNet,segmented,"[2, 288, 4, 200]"
+M08,FBCNet,logvar,"[2, 288, 4, 1]"
+M08,FBCNet,flattened,"[2, 1152]"
+M08,FBCNet,logits,"[2, 4]"
+M09,EEGCCT-2,input,"[2, 22, 800]"
+M09,EEGCCT-2,tokenizer_conv,"[2, 32, 1, 48]"
+M09,EEGCCT-2,tokens,"[2, 48, 32]"
+M09,EEGCCT-2,logits,"[2, 4]"
+M10,ShallowConvNet,input,"[2, 22, 800]"
+M10,ShallowConvNet,conv_time_spat,"[2, 40, 781, 1]"
+M10,ShallowConvNet,pool_safelog,"[2, 40, 61, 1]"
+M10,ShallowConvNet,logits,"[2, 4]"
+M11,TCFormer,input,"[2, 22, 800]"
+M11,TCFormer,multi_kernel_conv,"[2, 96, 22, 800]"
+M11,TCFormer,spatial_dw_pool1,"[2, 192, 1, 133]"
+M11,TCFormer,conv_tokens,"[2, 48, 19]"
+M11,TCFormer,transformer_reduced,"[2, 16, 19]"
+M11,TCFormer,tcn_input,"[2, 64, 19]"
+M11,TCFormer,tcn_last_step,"[2, 64, 1]"
+M11,TCFormer,logits,"[2, 4]"

@@ -1,0 +1,12 @@
+method,method_name,method_family,type,parameters,commit_sha,device_lane,gpu_priority
+M01,Log-bandpower + Shrinkage LDA,classical_spectral,classical,0,scipy-1.13/sklearn-1.5,cpu,NA
+M02,CSP + Shrinkage LDA,classical_spatial,classical,0,scipy-1.13/sklearn-1.5,cpu,NA
+M03,FBCSP + Linear SVM,classical_filterbank_csp,classical,0,scipy-1.13/sklearn-1.5,cpu,NA
+M04,Riemannian MDM,classical_riemannian,classical,0,0a6fab1c4362204cdb7b7f4c8cfe875f79a4e14c,cpu,NA
+M05,Tangent Space + Logistic Regression,classical_riemannian,classical,0,0a6fab1c4362204cdb7b7f4c8cfe875f79a4e14c,cpu,NA
+M06,Filter Bank Tangent Space + Logistic Regression,classical_riemannian,classical,0,0a6fab1c4362204cdb7b7f4c8cfe875f79a4e14c,cpu,NA
+M07,EEGNet,neural_compact_cnn,neural,7204,b9c38d4cde768783a47b666a95c01a0a95724974,gpu,2
+M08,FBCNet,neural_filterbank_cnn,neural,11812,de1bbdd8a54cb1e466830e3d47070e0e56761a37,gpu,1
+M09,EEGCCT-2,neural_conv_transformer,neural,33317,8006f5c072df6de7132939895ae8e2c047158476,gpu,5
+M10,ShallowConvNet,neural_shallow_convnet,neural,45884,b9c38d4cde768783a47b666a95c01a0a95724974,gpu,4
+M11,TCFormer,neural_temporal_conv_transformer,neural,124172,701a361640708ef1cc07cf22660d47edc6d9bf3c,gpu,3

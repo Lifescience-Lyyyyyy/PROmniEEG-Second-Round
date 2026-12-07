@@ -1,0 +1,2 @@
+preprocessing_hash,sampling_rate_hz,nyquist_hz,butterworth_order,wide_band_hz,csp_riemann_band_hz,filterbank_count,spd_8_30_invalid,spd_8_30_cond_max,spd_fb9_max_invalid,spd_fb9_max_cond,finite_fraction
+3570571a73227a4bfee8a2ad32f99a4a04ba0aa9566b7fff944a1efb689e789d,200,100.0,4,"[4.0, 40.0]","[8.0, 30.0]",9,0,7936.06150234827,0,8336.031702639195,1.0

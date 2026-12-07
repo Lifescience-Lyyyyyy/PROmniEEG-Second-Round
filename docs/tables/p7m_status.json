@@ -1,0 +1,9 @@
+{
+  "state": "completed",
+  "batch_name": "p7_motor02_specialist",
+  "code_sha256": "82ae2a5b778a5821",
+  "completed_experiments": 22,
+  "expected_experiments": 22,
+  "gpu_hours_used": 0.4813657278062439,
+  "gpu_hours_limit": 6.0
+}

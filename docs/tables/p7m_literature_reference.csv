@@ -1,0 +1,10 @@
+method,dataset,reported_metric,comparability_flag
+M01 LogBP+LDA,BCI Competition IV-2a / PhysioNet MI,4-class kappa ~0.35-0.45 / acc ~52-60%,different_dataset_and_channel_topology_not_directly_comparable
+M02 OVR-CSP+LDA,"BCI Competition IV-2a (250Hz, 22ch, session-wise)",4-class acc ~60-68% within-subject,different_dataset_and_channel_topology_not_directly_comparable
+M03 FBCSP+SVM,"BCI Competition IV-2a (Ang et al., 2008/2012)",4-class kappa ~0.57 / acc ~67.7% within-subject,different_dataset_and_channel_topology_not_directly_comparable
+M04/M05/M06 Riemannian,"BCI Competition IV-2a (Barachant et al., 2012)",4-class acc ~67-75% within-subject / lower LOSO,different_dataset_and_channel_topology_not_directly_comparable
+M07 EEGNet,"BCI Competition IV-2a (Lawhern et al., 2018)",Cross-subject 4-class ~55-68% depending on split,different_dataset_and_channel_topology_not_directly_comparable
+M08 FBCNet,"BCI Competition IV-2a (Mane et al., 2021)",Subject-independent 4-class ~60-76% (Chebyshev2 @ 250Hz),different_dataset_and_channel_topology_not_directly_comparable
+M09 EEGCCT-2,"BCI Competition IV-2a (Keutayeva et al., 2024)",4-class ~65-75% (250Hz),different_dataset_and_channel_topology_not_directly_comparable
+M10 ShallowConvNet,"BCI Competition IV-2a (Schirrmeister et al., 2017)",Within/Cross-subject 4-class ~71-74% within-subject,different_dataset_and_channel_topology_not_directly_comparable
+M11 TCFormer,"BCI Competition IV-2a (Altaheri et al., 2025)","Subject-independent LOSO ~71-74%, Within ~84% @ 250Hz",different_dataset_and_channel_topology_not_directly_comparable
