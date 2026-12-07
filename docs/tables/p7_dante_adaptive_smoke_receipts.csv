@@ -1,0 +1,6 @@
+check_name,status,detail
+gpu_router_grad_disease_01,passed,cls_only router_grad_norm=1.837e-03
+gpu_router_grad_motor_02,passed,cls_only router_grad_norm=1.385e-03
+gpu_throughput_motor_02,passed,"wps=292.5, vram=2991.9MiB"
+gpu_throughput_disease_01,passed,"wps=595.3, vram=2536.2MiB"
+gpu_throughput_disease_02,passed,"wps=163.4, vram=7469.4MiB"
