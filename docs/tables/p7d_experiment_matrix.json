@@ -1,0 +1,10 @@
+{
+  "batch": "p7_disease_specialists",
+  "stage_a_total_records": 52,
+  "stage_b_s42_records": 8,
+  "gpu_hours_limit": 4.0,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ]
+}

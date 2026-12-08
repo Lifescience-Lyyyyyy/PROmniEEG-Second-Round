@@ -1,0 +1,3 @@
+task,split,specialist_exp_id,specialist_method,n_windows,labram_bacc,specialist_bacc,both_correct_frac,labram_only_correct_frac,specialist_only_correct_frac,both_wrong_frac,error_jaccard,prediction_disagreement,diagnostic_oracle_bacc,oracle_gain_vs_labram_pp,oracle_gain_vs_best_single_pp
+disease_01,Split42,NA,checkpoint_unavailable,1512,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+disease_02,Split42,NA,checkpoint_unavailable,1132,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

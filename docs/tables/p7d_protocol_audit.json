@@ -1,0 +1,121 @@
+{
+  "benchmark": "P7-D",
+  "tasks": [
+    "disease_01",
+    "disease_02"
+  ],
+  "splits": [
+    "Split42 (development + inner GroupKFold CV)",
+    "Split43 (locked confirmation)"
+  ],
+  "split_caveat": "Split42 and Split43 were used in earlier P0-P6 engineering; neither is an unseen independent test set.",
+  "single_window_inference_contract": true,
+  "distillation_enabled": false,
+  "submission_v1_untouched": true,
+  "p6_local_files_present": false,
+  "p6_cloud_state": "present",
+  "historical_spectral_baseline": {
+    "source_module": "benchmark/spectral.py",
+    "classifier_in_spectral_fusion_paired": "MLP over concatenated normalized SpectralExtractor features (6 bands x (log10_abs + rel) + 2 ratios + entropy + peak_hz + peak_density + present = 18 dims/ch)",
+    "spectral_default_config": {
+      "window": "hann_periodic",
+      "segment_seconds": 2.0,
+      "overlap": 0.5,
+      "detrend": "constant",
+      "dtype": "float32",
+      "scaling": "onesided_density",
+      "average": "mean",
+      "integral": "bin_sum_times_df",
+      "band_edges": "left_closed_right_open",
+      "absolute_transform": "log10",
+      "power_floor": 1e-20,
+      "analysis_hz": [
+        0.5,
+        45.0
+      ],
+      "bands_hz": [
+        [
+          "delta",
+          0.5,
+          4.0
+        ],
+        [
+          "theta",
+          4.0,
+          8.0
+        ],
+        [
+          "alpha",
+          8.0,
+          13.0
+        ],
+        [
+          "beta",
+          13.0,
+          30.0
+        ],
+        [
+          "gamma",
+          30.0,
+          45.0
+        ],
+        [
+          "sigma",
+          11.0,
+          16.0
+        ]
+      ],
+      "ratios": [
+        [
+          "theta",
+          "alpha"
+        ],
+        [
+          "delta",
+          "beta"
+        ]
+      ],
+      "psd_bins_hz": [],
+      "missing": "zeros_and_presence",
+      "channels": "sorted_raw_trim_casefold",
+      "entropy": "shannon_normalized_over_analysis_bins",
+      "peak": "lowest_frequency_on_tie"
+    },
+    "match_status": "not_identical_to_p7d_a01_a03",
+    "reason": "Historical Spectral-only includes 11-16Hz sigma band, log10 transform, spectral_entropy/peak and an MLP head; P7-D A01 uses pure 6-band log-bandpower + L2 Logistic Regression (non-sigma, inner-CV C), and A03 adds complexity + CatBoost. Historical Spectral-only is preserved as descriptive_historical_reference."
+  },
+  "docs_and_tables_checked": {
+    "docs/evaluation_full_finetuning.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/evaluation_p2_augmentation.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/evaluation_p3_feature_augmentation.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/evaluation_p4_model_soup.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/evaluation_p5_stage2_data_optimization.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/evaluation_p6_final_training_and_submission.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/data_overview.md": {
+      "in_code_root": false,
+      "in_github_repo": false
+    },
+    "docs/tables/spectral_fusion_paired.csv": {
+      "in_code_root": false,
+      "in_github_repo": false
+    }
+  }
+}

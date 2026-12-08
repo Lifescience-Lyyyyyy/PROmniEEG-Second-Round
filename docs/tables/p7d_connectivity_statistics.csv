@@ -1,0 +1,2 @@
+dim,n_edges,n_segments,wpli_estimator,zero_denom_coh_count,zero_denom_wpli_count,nonfinite_events,mean_coh_by_band,mean_wpli_by_band
+950,190,9,ordinary_wpli,0,0,0,"{""delta"":0.5243538288225236,""theta"":0.4750500127601314,""alpha"":0.37686678317079797,""beta"":0.2929374238205788,""gamma"":0.2975635923533588}","{""delta"":0.4453119083667606,""theta"":0.4611380570033101,""alpha"":0.42838709035548345,""beta"":0.40246719202209613,""gamma"":0.41027083052899893}"

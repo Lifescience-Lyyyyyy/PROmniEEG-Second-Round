@@ -1,0 +1,28 @@
+{
+  "state": "completed",
+  "batch_name": "p7_disease_specialists",
+  "completed_units": 65,
+  "expected_units": 65,
+  "gpu_hours_used": 0.06647153511054865,
+  "gpu_hours_limit": 4.0,
+  "stage_c_decisions": [
+    {
+      "task": "disease_01",
+      "promote_stage_c": false,
+      "cond_a_beats_labram_1pp": false,
+      "cond_b_oracle_ge_5pp": false,
+      "best_specialist": "B03",
+      "best_s42_bacc": 0.7560838039560689,
+      "confound_s42_bacc": 0.6057801458693987
+    },
+    {
+      "task": "disease_02",
+      "promote_stage_c": true,
+      "cond_a_beats_labram_1pp": true,
+      "cond_b_oracle_ge_5pp": false,
+      "best_specialist": "B04",
+      "best_s42_bacc": 0.7817739593494126,
+      "confound_s42_bacc": 0.6797217306207524
+    }
+  ]
+}

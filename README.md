@@ -25,6 +25,7 @@
 - **SSVEP P7**　五种方法在 `ssvep_01` 两个被试隔离验证折上的成绩及相对 LaBraM 的配对差值。[SSVEP 专项基准](docs/evaluation_p7_ssvep_specialist_benchmark.md)
 - **DANTE-Adapt P7**　七个 200 Hz 任务上 `Fine-only*`、`Uniform*` 与 `Adaptive` 相对 `LaBraM Atom-L*` 原始 Full FT 的机制消融、门控与压缩诊断。[DANTE 自适应分词评估](docs/evaluation_p7_dante.md)
 - **Motor02 P7-M**　`motor_02` 上 11 种运动想象专用算法（6 种传统空间滤波/黎曼几何 + 5 种轻量化神经网络）在 Split42/Split43 相对 LaBraM 的双折基准、跨被试稳定性与错误互补性评估。[Motor02 专用算法基准](docs/evaluation_p7_motor02.md)
+- **Disease P7-D**　`disease_01` 与 `disease_02` 上 65 组疾病专用基准（传统频谱/黎曼切空间/连接/1/f 分解、`A2-A1` 参考消融、`CONFOUND` 质量探针与 5 种轻量化神经模型），发现 `B03 GREEN` 在 `disease_01` 取得 `75.61% / 82.24%` 领先及 `disease_02 Split43` 幅值混杂诊断。[疾病专用算法基准](docs/evaluation_p7_disease_specialists.md)
 
 ## 三人分工
 

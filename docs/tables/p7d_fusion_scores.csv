@@ -1,0 +1,2 @@
+experiment_id,task,split,method_id,specialist_branch,val_bacc,auroc,macro_f1,subject_balanced_window_bacc,delta_vs_labram_pp
+p7d.disease_02.s42.C01,disease_02,Split42,C01,HemisphericAsymmetry,0.751158926194115,0.8604745004464129,0.7547582562747688,0.7965827605539031,-0.9541073805885092
